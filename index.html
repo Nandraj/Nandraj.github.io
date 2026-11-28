@@ -3,392 +3,595 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- Primary SEO meta -->
-  <title>Nandraj Rathod | Python &amp; Full-Stack Developer | Portfolio</title>
-  <meta name="description" content="Nandraj Rathod — Python &amp; full-stack developer with 13+ years of experience. Expert in Django, Flask, FastAPI, GCP, RESTful APIs, web scraping, automation and GenAI. Explore projects &amp; download CV." />
-  <meta name="keywords" content="Nandraj Rathod, Python developer, full-stack developer, Django, Flask, FastAPI, GCP, backend development, RESTful APIs, web scraping, automation, data analytics, GenAI, LLM, RAG, LangChain, portfolio, CV" />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#0a0e1a" />
-  <link rel="canonical" href="https://nandraj.github.io/" />
-
-  <!-- Open Graph (Facebook / LinkedIn sharing) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Nandraj Rathod" />
-  <meta property="og:title" content="Nandraj Rathod | Python &amp; Full-Stack Developer" />
-  <meta property="og:description" content="Python &amp; full-stack developer with 13+ years of experience in backend, APIs, automation and GenAI." />
-  <meta property="og:url" content="https://nandraj.github.io/" />
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/26266562?v=4" />
-  <meta property="og:image:width" content="800" />
-  <meta property="og:image:height" content="800" />
-  <meta property="og:locale" content="en_US" />
-
-  <!-- Twitter (X) card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Nandraj Rathod | Python &amp; Full-Stack Developer" />
-  <meta name="twitter:description" content="Python &amp; full-stack developer with 13+ years of experience in backend, APIs, automation and GenAI." />
-  <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/26266562?v=4" />
-  <meta name="twitter:creator" content="@nandraj_rathod" />
-
+  <title>Nandraj Rathod — Python &amp; Full-Stack Developer</title>
+  <meta name="description" content="Nandraj Rathod is a Python & full-stack developer with 13+ years of industry experience, building scalable backends, APIs, automation and analytics solutions with Python, Django, Flask, FastAPI and GCP." />
+  <meta name="keywords" content="Nandraj Rathod, Python Developer, Full-Stack Developer, Django, Flask, FastAPI, GCP, Backend, GenAI, Portfolio" />
+  <meta property="og:title" content="Nandraj Rathod — Python & Full-Stack Developer" />
+  <meta property="og:description" content="Python & full-stack developer with 13+ years of industry experience. Backend, AI-ML SaaS products, Django, Flask, GCP, GenAI." />
+  <meta property="og:image" content="nr.jpg" />
+  <meta name="color-scheme" content="dark" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/jpeg" href="nr.jpg" />
 </head>
 <body>
 
-  <!-- ───────────────────────── NAV ───────────────────────── -->
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="logo" href="#home">NR<span class="logo-dot">.</span></a>
-      <nav class="menu" id="menu">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+  <!-- Ambient background -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+  <div class="mouse-glow" aria-hidden="true"></div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="logo" aria-label="Nandraj Rathod — Home">
+        <span class="logo-mark">NR</span>
+        <span class="logo-text">nandraj<span class="logo-dot">.</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certs" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="cv.pdf" class="btn btn-ghost btn-sm nav-cta" download>Download CV</a>
       </nav>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- ───────────────────────── HERO ───────────────────────── -->
-  <section id="home" class="hero">
-    <div class="glow" aria-hidden="true"></div>
-    <div class="wrap hero-inner">
-      <div class="hero-text">
-        <p class="eyebrow">// hello_world.py</p>
-        <h1>Nandraj <span class="grad">Rathod</span></h1>
-        <p class="typewriter" id="typewriter"></p>
-        <p class="lead">
-          Python &amp; full-stack developer with 13+ years of industry experience,
-          building scalable backends, APIs, automation and analytics
-          solutions with Python, Django, Flask, FastAPI and GCP.
-        </p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="assets/cv.pdf" download>Download CV</a>
-          <a class="btn btn-ghost" href="mailto:rathodnandraj@gmail.com">Get in touch</a>
-        </div>
-        <ul class="stats">
-          <li><span class="stat-num">13+</span><span class="stat-lbl">Years in industry</span></li>
-          <li><span class="stat-num">6+</span><span class="stat-lbl">Years as Python Dev</span></li>
-          <li><span class="stat-num">10+</span><span class="stat-lbl">Projects shipped</span></li>
-        </ul>
-      </div>
-      <div class="hero-photo">
-        <img src="assets/nr.jpg" alt="Nandraj Rathod, professional headshot" />
-        <div class="photo-ring" aria-hidden="true"></div>
-      </div>
-    </div>
-  </section>
+  <main id="top">
 
-  <!-- ───────────────────────── ABOUT ───────────────────────── -->
-  <section id="about" class="sec">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>About me</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-card reveal">
-          <p class="lead-about">
-            I am passionate about software development and eager to explore new
-            technologies. With 13+ years of industry experience — including 6 years
-            as a Python Developer — I have specialized in backend and web development,
-            while also working on web scraping, automation and analytics.
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge reveal">
+            <span class="pulse-dot"></span>
+            // hello_world.py
+          </div>
+          <h1 class="hero-title reveal">
+            Nandraj<br />
+            <span class="grad-text">Rathod</span>
+          </h1>
+          <p class="hero-typing reveal" aria-label="Python & Full-Stack Developer, Backend Engineer, AI-ML SaaS Developer">
+            <span id="typed">Python &amp; Full-Stack Developer</span><span class="caret" aria-hidden="true"></span>
           </p>
-          <p>
-            I bring a strong understanding of full-stack web development, with
-            deep expertise in backend technologies like <b>Flask, Django, SQL, ORM,
-            database design, GCP and RESTful APIs</b>, alongside working knowledge of
-            frontend tools such as <b>HTML, CSS, Bootstrap, JavaScript and React</b>.
-            I'm proficient in <b>Git, Linux and Jira</b>, and I bring both technical
-            depth and strong communication skills to cross-functional teams.
-            I've also been working with GenAI — building with <b>LLMs, RAG
-            pipelines and LangChain</b> in production SaaS products.
+          <p class="hero-sub reveal">
+            Python &amp; full-stack developer with <strong>13+ years of industry experience</strong>,
+            building scalable backends, APIs, automation and analytics solutions with Python,
+            Django, Flask, FastAPI and GCP.
           </p>
-          <ul class="about-facts">
-            <li>📍 Rajkot, Gujarat, India</li>
-            <li>💼 Backend · Web · Automation · Analytics</li>
-            <li>🚀 Comfortable with new tech — always trying it out</li>
+          <div class="hero-actions reveal">
+            <a href="mailto:rathodnandraj@gmail.com" class="btn btn-primary">Get in touch <span class="btn-arrow" aria-hidden="true">→</span></a>
+            <a href="cv.pdf" class="btn btn-ghost" download>Download CV</a>
+          </div>
+          <ul class="hero-stats reveal">
+            <li>
+              <span class="stat-num" data-count="13">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Years in Industry</span>
+            </li>
+            <li>
+              <span class="stat-num" data-count="6">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Years as Python Dev</span>
+            </li>
+            <li>
+              <span class="stat-num" data-count="10">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Projects Shipped</span>
+            </li>
+            <li>
+              <span class="stat-num" data-count="5">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Certifications</span>
+            </li>
           </ul>
         </div>
-        <aside class="about-side reveal">
-          <div class="card-fact">
-            <span class="fact-k">Current role</span>
-            <strong>Python · AWS · GenAI Consultant</strong>
-            <span class="fact-v">SecureKloud Tech. Ltd., Chennai</span>
-          </div>
-          <div class="card-fact">
-            <span class="fact-k">Core focus</span>
-            <strong>Python backend &amp; APIs</strong>
-            <span class="fact-v">Django · Flask · GCP · SQLAlchemy · FastAPI</span>
-          </div>
-          <div class="card-fact">
-            <span class="fact-k">Bonus skills</span>
-            <strong>Web scraping · Automation · Data analytics</strong>
-            <span class="fact-v">Selenium · BeautifulSoup · Pandas · Matplotlib</span>
-          </div>
-          <div class="card-fact">
-            <span class="fact-k">Reach me</span>
-            <a class="fact-link" href="mailto:rathodnandraj@gmail.com">rathodnandraj@gmail.com</a>
-            <span class="fact-v">or +91 851190 6562</span>
-          </div>
-        </aside>
-      </div>
-    </div>
-  </section>
 
-  <!-- ───────────────────────── SKILLS ───────────────────────── -->
-  <section id="skills" class="sec sec-alt">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Tech stack</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-group reveal">
-          <h3 class="skill-title">Backend &amp; APIs</h3>
-          <ul class="chips">
-            <li>Django</li><li>Flask</li><li>FastAPI</li><li>RESTful APIs</li>
-            <li>Serverless</li><li>Micro-services</li><li>Application design</li>
-          </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="skill-title">Databases &amp; Data</h3>
-          <ul class="chips">
-            <li>SQL</li><li>MySQL</li><li>PostgreSQL</li><li>ORM</li>
-            <li>SQLAlchemy</li><li>DB Design</li><li>Pandas</li>
-            <li>Matplotlib</li><li>Data Analytics</li>
-          </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="skill-title">Cloud &amp; Infra</h3>
-          <ul class="chips">
-            <li>GCP</li><li>AWS</li><li>Linux</li><li>Git</li>
-            <li>Version Control</li><li>Jira</li><li>Agile</li>
-          </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="skill-title">Frontend</h3>
-          <ul class="chips">
-            <li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li>
-            <li>jQuery</li><li>React (basic)</li>
-          </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="skill-title">Automation &amp; Scraping</h3>
-          <ul class="chips">
-            <li>Selenium</li><li>BeautifulSoup</li><li>PyQt5</li><li>Eel</li>
-            <li>Nativescript</li><li>Web Scraping</li>
-          </ul>
-        </div>
-        <div class="skill-group reveal">
-          <h3 class="skill-title">AI / ML Exposure</h3>
-          <ul class="chips">
-            <li>GenAI</li><li>LLM</li><li>RAG</li><li>LangChain</li>
-            <li>ML models</li><li>Kaggle projects</li>
-          </ul>
+        <div class="hero-visual reveal">
+          <div class="photo-frame" id="photoFrame">
+            <img src="nr.jpg" alt="Nandraj Rathod" class="photo" loading="eager" />
+            <div class="photo-ring"></div>
+          </div>
+          <span class="float-chip chip-1">Python</span>
+          <span class="float-chip chip-2">Flask / FastAPI</span>
+          <span class="float-chip chip-3">GCP</span>
+          <span class="float-chip chip-4">GenAI</span>
+          <span class="float-chip chip-5">AI-ML SaaS</span>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ───────────────────────── EXPERIENCE ────────────────────── -->
-  <section id="experience" class="sec">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Experience</h2>
+      <div class="hero-scroll" aria-hidden="true">
+        <span></span>
+        <span class="hero-scroll-label">Scroll</span>
       </div>
-      <div class="timeline">
-        <article class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-body">
-            <span class="tl-dates">Apr 2025 — Present</span>
-            <h3>Python · AWS &amp; GenAI Consultant — Backend Services</h3>
-            <p class="tl-org">SecureKloud Tech. Ltd., Chennai</p>
-            <p class="tl-desc">Backend development for AI-ML SaaS products with Python, Flask, GCP and GenAI — designing and shipping RESTful APIs and micro-services.</p>
-          </div>
-        </article>
-        <article class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-body">
-            <span class="tl-dates">Dec 2024 — Mar 2025</span>
-            <h3>Sr. Software Engineer</h3>
-            <p class="tl-org">Armakuni India Pvt. Ltd., Ahmedabad</p>
-            <p class="tl-desc">Senior-level engineering role with deep focus on backend reliability, performance and collaboration in a dynamic product environment.</p>
-          </div>
-        </article>
-        <article class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-body">
-            <span class="tl-dates">Nov 2021 — Dec 2024</span>
-            <h3>Lead Associate — Data Analytics &amp; Backend Developer</h3>
-            <p class="tl-org">SecureKloud Tech. Ltd., Chennai</p>
-            <p class="tl-desc">Python developer &amp; analyst on Google benchmarking projects and AI-ML SaaS products: doc parsing &amp; classification, custom ML models, LLM integration, GCP/AWS/Azure APIs, and benchmarking metrics (Precision, Recall, F1) from structured reporting pipelines.</p>
-          </div>
-        </article>
-        <article class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-body">
-            <span class="tl-dates">Jan 2020 — Nov 2021</span>
-            <h3>Freelance Python Developer</h3>
-            <p class="tl-org">Independent</p>
-            <p class="tl-desc">End-to-end delivery of Python projects — web apps, data tools and automation for clients.</p>
-          </div>
-        </article>
-        <article class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-body">
-            <span class="tl-dates">Nov 2016 — Dec 2019</span>
-            <h3>GST Consultant</h3>
-            <p class="tl-org">Hiren Thakker &amp; Associates, CA</p>
-            <p class="tl-desc">Client consultation and relationship management in the GST domain — the foundation for my GST tooling projects (GST Auto, GST Task Manager, GSTIndia).</p>
-          </div>
-        </article>
-        <article class="tl-item reveal">
-          <div class="tl-dot"></div>
-          <div class="tl-body">
-            <span class="tl-dates">Feb 2013 — Feb 2016</span>
-            <h3>Article Assistant — Accounting, Auditing &amp; Corporate Law</h3>
-            <p class="tl-org">Hiren Thakker &amp; Associates, CA</p>
-            <p class="tl-desc">Early career exposure to compliance and documentation — trained in attention to detail and precise communication.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ───────────────────────── PROJECTS ──────────────────────── -->
-  <section id="projects" class="sec sec-alt">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Selected projects</h2>
-        <p class="sec-sub">From production e-commerce to AI benchmarking pipelines — explore my open-source work on <a class="link" href="https://github.com/Nandraj" target="_blank" rel="noopener">GitHub</a>.</p>
-      </div>
-      <div class="project-grid">
-
-        <a class="project-card reveal" href="https://stylista007.in/" target="_blank" rel="noopener">
-          <span class="p-tag">E-commerce</span>
-          <h3>Stylista Fashion Shop</h3>
-          <p>Single-vendor e-commerce platform with a Flask backend, MySQL database and RESTful APIs.</p>
-          <span class="p-tech">Flask · SQLAlchemy · MySQL · JS · jQuery</span>
-        </a>
-
-        <a class="project-card reveal" href="https://github.com/Nandraj/Robbin" target="_blank" rel="noopener">
-          <span class="p-tag">Web App</span>
-          <h3>Robbin</h3>
-          <p>Task/work-management web solution for finance and legal consultants, built on Django + PostgreSQL.</p>
-          <span class="p-tech">Django · PostgreSQL · Bootstrap · OOPs</span>
-        </a>
-
-        <a class="project-card reveal" href="https://github.com/Nandraj/ThreeR_Kids_Nativescript_App" target="_blank" rel="noopener">
-          <span class="p-tag">Mobile</span>
-          <h3>3R Kids Mobile App</h3>
-          <p>Interactive multilingual education app for kindergarten children, cross-platform via Nativescript.</p>
-          <span class="p-tech">JavaScript · Nativescript · CSS · XML</span>
-        </a>
-
-        <a class="project-card reveal" href="https://github.com/Nandraj/GST_Auto_PyQt" target="_blank" rel="noopener">
-          <span class="p-tag">Desktop</span>
-          <h3>GST Auto</h3>
-          <p>GST client data access and auto-login desktop tool with Selenium — shipped in PyQt5 and Eel versions.</p>
-          <span class="p-tech">Python · PyQt5 · Eel · Selenium</span>
-        </a>
-
-        <a class="project-card reveal" href="https://github.com/Nandraj/GSTIndia/tree/master/GST_Tools_Flask_App" target="_blank" rel="noopener">
-          <span class="p-tag">Tools</span>
-          <h3>NR GST Tools</h3>
-          <p>Flask toolkit for GST workflows — Excel-to-JSON conversion and Excel reformatting.</p>
-          <span class="p-tech">Flask · MySQL · Bootstrap · jQuery</span>
-        </a>
-
-        <a class="project-card reveal" href="#contact">
-          <span class="p-tag">Internal</span>
-          <h3>Google Benchmarking Projects</h3>
-          <p>Doc parsing, classification, custom ML models and LLM integration at scale — GCP/AWS/Azure via REST APIs &amp; SDKs.</p>
-          <span class="p-tech">Pandas · NumPy · GCP SDK · boto3 · Azure SDK</span>
-        </a>
-
-        <a class="project-card reveal" href="#contact">
-          <span class="p-tag">Internal</span>
-          <h3>AI-ML SaaS Products</h3>
-          <p>Backend services with Flask, FastAPI, GCP and GenAI/RAG — including web scraping pipelines for ML teams.</p>
-          <span class="p-tech">Flask · FastAPI · SQLAlchemy · GCP · GenAI · RAG</span>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ─────────────────────── EDUCATION ───────────────────────── -->
-  <section id="education" class="sec">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Education &amp; certifications</h2>
-      </div>
-      <div class="edu-grid">
-        <div class="edu-card reveal">
-          <h3>CA(I)</h3>
-          <p>The Institute of Chartered Accountants of India (ICAI)</p>
-          <span class="edu-year">2011 — 2016</span>
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">01</span>
+          <h2 class="section-title">About <span class="grad-text">Me</span></h2>
         </div>
-        <div class="edu-card reveal">
-          <h3>CS(E)</h3>
-          <p>The Institute of Company Secretaries of India (ICSI)</p>
-          <span class="edu-year">2013 — 2014</span>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">
+              I am passionate about software development and eager to explore new technologies.
+              With 13+ years of industry experience — including 6 years as a Python Developer —
+              I have specialized in backend and web development, while also working on web scraping,
+              automation and analytics.
+            </p>
+            <p>
+              I bring a strong understanding of full-stack web development, with deep expertise in
+              backend technologies like <strong>Flask, FastAPI, SQL, ORM, database design, GCP and RESTful APIs</strong>,
+              alongside working knowledge of frontend tools such as <strong>HTML, CSS, Bootstrap, JavaScript and React</strong>.
+              I'm proficient in <strong>Git, Linux and Jira</strong>, and I bring both technical depth and strong
+              communication skills to cross-functional teams. I've also been working with GenAI — building with
+              <strong>LLMs, RAG pipelines and LangChain</strong> in production SaaS products.
+            </p>
+            <div class="about-facts">
+              <div class="fact">
+                <span class="fact-icon">📍</span>
+                <span>Rajkot, Gujarat, India</span>
+              </div>
+              <div class="fact">
+                <span class="fact-icon">💼</span>
+                <span>Backend · GenAI · Automation · Analytics</span>
+              </div>
+              <div class="fact">
+                <span class="fact-icon">🚀</span>
+                <span>Comfortable with new tech — always trying it out</span>
+              </div>
+              <div class="fact">
+                <span class="fact-icon">💼</span>
+                <span>Current role: Python · GCP · GenAI Consultant — SecureKloud Tech. Ltd., Chennai</span>
+              </div>
+              <div class="fact">
+                <span class="fact-icon">⚙️</span>
+                <span>Core focus: Python backend &amp; APIs — Flask · FastAPI · GCP · SQLAlchemy</span>
+              </div>
+              <div class="fact">
+                <span class="fact-icon">🔌</span>
+                <span>Bonus skills: Web scraping · Automation · Data analytics — Selenium · BeautifulSoup · Pandas · Matplotlib</span>
+              </div>
+            </div>
+            <ul class="soft-skills">
+              <li>Communication</li>
+              <li>Time Management</li>
+              <li>Versatility</li>
+              <li>Teamwork</li>
+              <li>Agile</li>
+            </ul>
+          </div>
+          <div class="about-card reveal">
+            <h3 class="about-card-title">Contact</h3>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-ico" aria-hidden="true">📞</span>
+                <span><small>Cell &nbsp;</small><a href="tel:+918511906562">+91 851190 6562</a></span>
+              </li>
+              <li>
+                <span class="contact-ico" aria-hidden="true">✉️</span>
+                <span><small>Email &nbsp;</small><a href="mailto:rathodnandraj@gmail.com">rathodnandraj@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="contact-ico" aria-hidden="true">💼</span>
+                <span><small>LinkedIn &nbsp;</small><a href="https://in.linkedin.com/in/nandraj-rathod" target="_blank" rel="noopener">@nandraj-rathod</a></span>
+              </li>
+              <li>
+                <span class="contact-ico" aria-hidden="true">📍</span>
+                <span><small>Address &nbsp;</small>Rajkot-360002, Gujarat, India</span>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
-      <div class="certs reveal">
-        <span class="cert">Kaggle — Python, Data Visualization, SQL</span>
-        <span class="cert">DataCamp — Python, SQL, Git, Shell</span>
-        <span class="cert">Udemy — Python, Python-OOP, Flask</span>
-        <span class="cert">FreeCodeCamp — Responsive Web Design</span>
-        <span class="cert">SoloLearn — Python, HTML, JS</span>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ───────────────────────── CONTACT ───────────────────────── -->
-  <section id="contact" class="sec sec-alt">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Contact</h2>
-        <p class="sec-sub">Drop me an email if I can help you with anything.</p>
-      </div>
-      <div class="contact-grid">
-        <a class="contact-card reveal" href="mailto:rathodnandraj@gmail.com">
-          <div class="c-icon">✉</div>
-          <h3>Email</h3>
-          <p>rathodnandraj@gmail.com</p>
-        </a>
-        <a class="contact-card reveal" href="tel:+918511906562">
-          <div class="c-icon">☎</div>
-          <h3>Phone</h3>
-          <p>+91 851190 6562</p>
-        </a>
-        <a class="contact-card reveal" href="https://github.com/Nandraj" target="_blank" rel="noopener">
-          <div class="c-icon">⌁</div>
-          <h3>GitHub</h3>
-          <p>github.com/Nandraj</p>
-        </a>
-        <a class="contact-card reveal" href="https://in.linkedin.com/in/nandraj-rathod" target="_blank" rel="noopener">
-          <div class="c-icon">in</div>
-          <h3>LinkedIn</h3>
-          <p>nandraj-rathod</p>
-        </a>
-      </div>
-    </div>
-  </section>
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">02</span>
+          <h2 class="section-title">Skills &amp; <span class="grad-text">Toolbox</span></h2>
+        </div>
 
-  <!-- ───────────────────────── FOOTER ───────────────────────── -->
-  <footer class="foot">
-    <div class="wrap foot-inner">
-      <span>© 2026 Nandraj Rathod. Built with Python energy.</span>
-      <a href="#home" class="to-top">Back to top ↑</a>
+        <div class="skills-grid">
+          <div class="skill-panel reveal">
+            <h3 class="skill-panel-title">Languages</h3>
+            <div class="skill-bars">
+              <div class="skill-bar"><span class="skill-name">Python</span><span class="bar"><span class="bar-fill" style="--fill:95%"></span></span><span class="skill-val">95%</span></div>
+              <div class="skill-bar"><span class="skill-name">JavaScript</span><span class="bar"><span class="bar-fill" style="--fill:78%"></span></span><span class="skill-val">78%</span></div>
+              <div class="skill-bar"><span class="skill-name">SQL</span><span class="bar"><span class="bar-fill" style="--fill:85%"></span></span><span class="skill-val">85%</span></div>
+              <div class="skill-bar"><span class="skill-name">HTML</span><span class="bar"><span class="bar-fill" style="--fill:90%"></span></span><span class="skill-val">90%</span></div>
+              <div class="skill-bar"><span class="skill-name">CSS</span><span class="bar"><span class="bar-fill" style="--fill:85%"></span></span><span class="skill-val">85%</span></div>
+            </div>
+          </div>
+
+          <div class="skill-panel reveal">
+            <h3 class="skill-panel-title">Frameworks &amp; Tools</h3>
+            <div class="skill-bars">
+              <div class="skill-bar"><span class="skill-name">Django</span><span class="bar"><span class="bar-fill" style="--fill:90%"></span></span><span class="skill-val">90%</span></div>
+              <div class="skill-bar"><span class="skill-name">Flask / FastAPI</span><span class="bar"><span class="bar-fill" style="--fill:90%"></span></span><span class="skill-val">90%</span></div>
+              <div class="skill-bar"><span class="skill-name">GCP / AWS </span><span class="bar"><span class="bar-fill" style="--fill:78%"></span></span><span class="skill-val">78%</span></div>
+              <div class="skill-bar"><span class="skill-name">MySQL / Postgres</span><span class="bar"><span class="bar-fill" style="--fill:82%"></span></span><span class="skill-val">82%</span></div>
+              <div class="skill-bar"><span class="skill-name">Pandas · NumPy · Matplotlib</span><span class="bar"><span class="bar-fill" style="--fill:75%"></span></span><span class="skill-val">75%</span></div>
+              <div class="skill-bar"><span class="skill-name">Selenium · BS4 · Git</span><span class="bar"><span class="bar-fill" style="--fill:80%"></span></span><span class="skill-val">80%</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-chips reveal">
+          <h3 class="skill-panel-title">Tech <span class="grad-text">Stack</span></h3>
+          <div class="skill-cats">
+            <div class="skill-cat">
+              <h4 class="skill-cat-title">Backend &amp; APIs</h4>
+              <div class="chips">
+                <span class="chip">Django</span>
+                <span class="chip">Flask</span>
+                <span class="chip">FastAPI</span>
+                <span class="chip">RESTful APIs</span>
+                <span class="chip">Serverless</span>
+                <span class="chip">Micro-services</span>
+                <span class="chip">Application design</span>
+              </div>
+            </div>
+            <div class="skill-cat">
+              <h4 class="skill-cat-title">Databases &amp; Data</h4>
+              <div class="chips">
+                <span class="chip">SQL</span>
+                <span class="chip">MySQL</span>
+                <span class="chip">PostgreSQL</span>
+                <span class="chip">ORM</span>
+                <span class="chip">SQLAlchemy</span>
+                <span class="chip">DB Design</span>
+                <span class="chip">Pandas</span>
+                <span class="chip">Matplotlib</span>
+                <span class="chip">Data Analytics</span>
+              </div>
+            </div>
+            <div class="skill-cat">
+              <h4 class="skill-cat-title">Cloud &amp; Infra</h4>
+              <div class="chips">
+                <span class="chip">GCP</span>
+                <span class="chip">AWS</span>
+                <span class="chip">Linux</span>
+                <span class="chip">Git</span>
+                <span class="chip">Version Control</span>
+                <span class="chip">Jira</span>
+                <span class="chip">Agile</span>
+              </div>
+            </div>
+            <div class="skill-cat">
+              <h4 class="skill-cat-title">Frontend</h4>
+              <div class="chips">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">Bootstrap</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">jQuery</span>
+                <span class="chip">React (basic)</span>
+              </div>
+            </div>
+            <div class="skill-cat">
+              <h4 class="skill-cat-title">Automation &amp; Scraping</h4>
+              <div class="chips">
+                <span class="chip">Selenium</span>
+                <span class="chip">BeautifulSoup</span>
+                <span class="chip">PyQt5</span>
+                <span class="chip">Eel</span>
+                <span class="chip">Nativescript</span>
+                <span class="chip">Web Scraping</span>
+              </div>
+            </div>
+            <div class="skill-cat">
+              <h4 class="skill-cat-title">AI / ML Exposure</h4>
+              <div class="chips">
+                <span class="chip">GenAI</span>
+                <span class="chip">LLM</span>
+                <span class="chip">RAG</span>
+                <span class="chip">LangChain</span>
+                <span class="chip">ML models</span>
+                <span class="chip">Kaggle projects</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">03</span>
+          <h2 class="section-title">Work <span class="grad-text">Experience</span></h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Python · AWS &amp; GenAI Consultant — Backend Services</h3>
+                  <p class="timeline-org">SecureKloud Tech. Ltd., Chennai</p>
+                </div>
+                <span class="timeline-date">Apr 2025 → Present</span>
+              </div>
+              <p class="timeline-desc">Backend development for AI-ML SaaS products with Python, Flask, GCP and GenAI — designing and shipping RESTful APIs and micro-services.</p>
+              <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">GCP</span><span class="chip">GenAI</span><span class="chip">RAG</span><span class="chip">REST API</span></div>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Sr. Software Engineer</h3>
+                  <p class="timeline-org">Armakuni India Pvt. Ltd., Ahmedabad</p>
+                </div>
+                <span class="timeline-date">Dec 2024 → Mar 2025</span>
+              </div>
+              <p class="timeline-desc">Senior-level engineering role with deep focus on backend reliability, performance and collaboration in a dynamic product environment.</p>
+              <div class="chips"><span class="chip">Python</span><span class="chip">AWS</span><span class="chip">GenAI</span><span class="chip">REST API</span></div>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Lead Associate — Data Analytics &amp; Backend Developer</h3>
+                  <p class="timeline-org">SecureKloud Tech. Ltd., Chennai</p>
+                </div>
+                <span class="timeline-date">Nov 2021 → Dec 2024</span>
+              </div>
+              <p class="timeline-desc">Python developer &amp; analyst on Google benchmarking projects and AI-ML SaaS products: doc parsing &amp; classification, custom ML models, LLM integration, GCP/AWS/Azure APIs, and benchmarking metrics (Precision, Recall, F1) from structured reporting pipelines.</p>
+              <div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">GCP SDK</span><span class="chip">boto3</span><span class="chip">Azure SDK</span><span class="chip">requests</span></div>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Freelance Python Developer</h3>
+                  <p class="timeline-org">Independent</p>
+                </div>
+                <span class="timeline-date">Jan 2020 → Nov 2021</span>
+              </div>
+              <p class="timeline-desc">End-to-end delivery of Python projects — web apps, data tools and automation for clients.</p>
+              <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">MySQL</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">GST Consultant</h3>
+                  <p class="timeline-org">Hiren Thakker &amp; Associates, CA</p>
+                </div>
+                <span class="timeline-date">Nov 2016 → Dec 2019</span>
+              </div>
+              <p class="timeline-desc">Client consultation and relationship management in the GST domain — the foundation for my GST tooling projects (GST Auto, GST Task Manager, GSTIndia).</p>
+              <div class="chips"><span class="chip">Consulting</span><span class="chip">GST</span><span class="chip">Selenium</span></div>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Article Assistant</h3>
+                  <p class="timeline-org">Hiren Thakker &amp; Associates, CA</p>
+                </div>
+                <span class="timeline-date">Feb 2013 → Feb 2016</span>
+              </div>
+              <p class="timeline-desc">Early career exposure to compliance and documentation — trained in attention to detail and precise communication.</p>
+              <div class="chips"><span class="chip">Accounting</span><span class="chip">Auditing</span><span class="chip">Corporate Law</span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">04</span>
+          <h2 class="section-title">Selected <span class="grad-text">Projects</span></h2>
+          <p class="section-sub reveal">From production e-commerce to AI benchmarking pipelines — explore my open-source work on GitHub.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card featured reveal">
+            <div class="project-icon" aria-hidden="true">🛒</div>
+            <div class="project-body">
+              <h3 class="project-name">Stylista Fashion Shop</h3>
+              <p class="project-desc">Single-vendor e-commerce platform with a Flask backend, MySQL database and RESTful APIs.</p>
+              <div class="chips"><span class="chip">Flask</span><span class="chip">SQLAlchemy</span><span class="chip">MySQL</span><span class="chip">JS</span><span class="chip">jQuery</span></div>
+              <div class="project-links"><a href="https://stylista007.in/" target="_blank" rel="noopener">stylista007.in</a><a href="https://github.com/Nandraj" target="_blank" rel="noopener">GitHub →</a></div>
+            </div>
+          </article>
+          <article class="project-card featured reveal">
+            <div class="project-icon" aria-hidden="true">✅</div>
+            <div class="project-body">
+              <h3 class="project-name">Robbin</h3>
+              <p class="project-desc">Task/work-management web solution for finance and legal consultants, built on Django + PostgreSQL.</p>
+              <div class="chips"><span class="chip">Django</span><span class="chip">PostgreSQL</span><span class="chip">Bootstrap</span><span class="chip">OOPs</span></div>
+              <div class="project-links"><a href="https://github.com/Nandraj/Robbin" target="_blank" rel="noopener">GitHub →</a></div>
+            </div>
+          </article>
+          <article class="project-card featured reveal">
+            <div class="project-icon" aria-hidden="true">📱</div>
+            <div class="project-body">
+              <h3 class="project-name">3R Kids Mobile App</h3>
+              <p class="project-desc">Interactive multilingual education app for kindergarten children, cross-platform via Nativescript.</p>
+              <div class="chips"><span class="chip">JavaScript</span><span class="chip">Nativescript</span><span class="chip">CSS</span><span class="chip">XML</span></div>
+              <div class="project-links"><a href="https://github.com/Nandraj/ThreeR_Kids_Nativescript_App" target="_blank" rel="noopener">GitHub →</a></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon" aria-hidden="true">🧾</div>
+            <div class="project-body">
+              <h3 class="project-name">GST Auto</h3>
+              <p class="project-desc">GST client data access and auto-login desktop tool with Selenium — shipped in PyQt5 and Eel versions.</p>
+              <div class="chips"><span class="chip">Python</span><span class="chip">PyQt5</span><span class="chip">Eel</span><span class="chip">Selenium</span></div>
+              <div class="project-links"><a href="https://github.com/Nandraj/GST_Auto_PyQt" target="_blank" rel="noopener">GitHub →</a></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon" aria-hidden="true">🗂️</div>
+            <div class="project-body">
+              <h3 class="project-name">NR GST Tools</h3>
+              <p class="project-desc">Flask toolkit for GST workflows — Excel-to-JSON conversion and Excel reformatting.</p>
+              <div class="chips"><span class="chip">Flask</span><span class="chip">MySQL</span><span class="chip">Bootstrap</span><span class="chip">jQuery</span></div>
+              <div class="project-links"><a href="https://github.com/Nandraj/GSTIndia/tree/master/GST_Tools_Flask_App" target="_blank" rel="noopener">GitHub →</a></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon" aria-hidden="true">📊</div>
+            <div class="project-body">
+              <h3 class="project-name">Google Benchmarking Projects</h3>
+              <p class="project-desc">Doc parsing, classification, custom ML models and LLM integration at scale — GCP/AWS/Azure via REST APIs &amp; SDKs.</p>
+              <div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">GCP SDK</span><span class="chip">boto3</span><span class="chip">Azure SDK</span></div>
+              <div class="project-links"><span class="project-links-muted">Internal project</span></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-icon" aria-hidden="true">🤖</div>
+            <div class="project-body">
+              <h3 class="project-name">AI-ML SaaS Products</h3>
+              <p class="project-desc">Backend services with Flask, FastAPI, GCP and GenAI/RAG — including web scraping pipelines for ML teams.</p>
+              <div class="chips"><span class="chip">Flask</span><span class="chip">FastAPI</span><span class="chip">SQLAlchemy</span><span class="chip">GCP</span><span class="chip">GenAI</span><span class="chip">RAG</span></div>
+              <div class="project-links"><span class="project-links-muted">Internal project</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section" id="certs">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">05</span>
+          <h2 class="section-title">Certifications &amp; <span class="grad-text">Education</span></h2>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card reveal">
+            <div class="cert-logo" aria-hidden="true">🏆</div>
+            <h3 class="cert-name">Kaggle</h3>
+            <p class="cert-detail">Python · Data Visualization · SQL</p>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-logo" aria-hidden="true">🎓</div>
+            <h3 class="cert-name">FreeCodeCamp</h3>
+            <p class="cert-detail">Responsive Web Design</p>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-logo" aria-hidden="true">📚</div>
+            <h3 class="cert-name">DataCamp</h3>
+            <p class="cert-detail">Python · SQL · Git · Shell</p>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-logo" aria-hidden="true">📱</div>
+            <h3 class="cert-name">SoloLearn</h3>
+            <p class="cert-detail">Python · HTML · JavaScript</p>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-logo" aria-hidden="true">🎧</div>
+            <h3 class="cert-name">Udemy</h3>
+            <p class="cert-detail">Python · Python-OOP · Flask</p>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card reveal">
+            <div class="edu-icon" aria-hidden="true">⚖️</div>
+            <div>
+              <h3 class="edu-name">CA(I)</h3>
+              <p class="edu-org">The Institute of Chartered Accountants of India (ICAI)</p>
+              <span class="edu-date">2011 → 2016</span>
+            </div>
+          </div>
+          <div class="edu-card reveal">
+            <div class="edu-icon" aria-hidden="true">📜</div>
+            <div>
+              <h3 class="edu-name">CS(E)</h3>
+              <p class="edu-org">The Institute of Company Secretaries of India (ICSI)</p>
+              <span class="edu-date">2013 → 2014</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num">06</span>
+          <h2 class="section-title">Let's <span class="grad-text">Connect</span></h2>
+          <p class="section-sub reveal">
+            Drop me an email if I can help you with anything.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <label class="field">
+              <span class="field-label">Name</span>
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label class="field">
+              <span class="field-label">Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label class="field">
+              <span class="field-label">Message</span>
+              <textarea name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block">Send Message <span class="btn-arrow" aria-hidden="true">→</span></button>
+            <p class="form-note" id="formNote" role="status"></p>
+          </form>
+
+          <div class="socials reveal">
+            <a class="social-card" href="mailto:rathodnandraj@gmail.com">
+              <span class="social-icon" aria-hidden="true">✉️</span>
+              <span class="social-name">Email</span>
+              <span class="social-handle">rathodnandraj@gmail.com</span>
+            </a>
+            <a class="social-card" href="tel:+918511906562">
+              <span class="social-icon" aria-hidden="true">☎️</span>
+              <span class="social-name">Phone</span>
+              <span class="social-handle">+91 851190 6562</span>
+            </a>
+            <a class="social-card" href="https://github.com/Nandraj" target="_blank" rel="noopener">
+              <span class="social-icon" aria-hidden="true">⚔️</span>
+              <span class="social-name">GitHub</span>
+              <span class="social-handle">github.com/Nandraj</span>
+            </a>
+            <a class="social-card" href="https://in.linkedin.com/in/nandraj-rathod" target="_blank" rel="noopener">
+              <span class="social-icon" aria-hidden="true">💼</span>
+              <span class="social-name">LinkedIn</span>
+              <span class="social-handle">in.linkedin.com/in/nandraj-rathod</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">nandraj<span class="logo-dot">.</span></span>
+      <p class="footer-text">© <span id="year">2026</span> Nandraj Rathod. Built with Python energy.</p>
+      <a class="footer-top" href="#top" aria-label="Back to top">↑</a>
     </div>
   </footer>
 
-  <script src="scripts.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
