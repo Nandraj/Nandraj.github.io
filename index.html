@@ -1,597 +1,612 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nandraj Rathod — Python &amp; Full-Stack Developer</title>
-  <meta name="description" content="Nandraj Rathod is a Python & full-stack developer with 13+ years of industry experience, building scalable backends, APIs, automation and analytics solutions with Python, Django, Flask, FastAPI and GCP." />
-  <meta name="keywords" content="Nandraj Rathod, Python Developer, Full-Stack Developer, Django, Flask, FastAPI, GCP, Backend, GenAI, Portfolio" />
-  <meta property="og:title" content="Nandraj Rathod — Python & Full-Stack Developer" />
-  <meta property="og:description" content="Python & full-stack developer with 13+ years of industry experience. Backend, AI-ML SaaS products, Django, Flask, GCP, GenAI." />
-  <meta property="og:image" content="nr.jpg" />
-  <meta name="color-scheme" content="dark" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" type="image/jpeg" href="nr.jpg" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nandraj Rathod — Python & Full-Stack AI Developer</title>
+<meta name="description" content="Nandraj Rathod — Python & Full-Stack AI Developer from Rajkot, India. 13+ years in industry building backends, APIs, automation, analytics and GenAI SaaS products.">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Caveat:wght@600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body id="top">
 
-  <!-- Ambient background -->
-  <canvas id="particles" aria-hidden="true"></canvas>
-  <div class="glow glow-a" aria-hidden="true"></div>
-  <div class="glow glow-b" aria-hidden="true"></div>
-  <div class="mouse-glow" aria-hidden="true"></div>
+<!-- ===== Shared SVG filters: crayon fill, pencil wobble, stipple ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="crayon" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence id="boil" type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="2" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="4" xChannelSelector="R" yChannelSelector="G" result="wob"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="g"/>
+      <feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  3.3 0 0 0 -1.95" result="holes"/>
+      <feComposite in="wob" in2="holes" operator="out"/>
+    </filter>
+    <filter id="pencil" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="8" result="w"/>
+      <feDisplacementMap in="SourceGraphic" in2="w" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>
 
-  <!-- Nav -->
-  <header class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="#top" class="logo" aria-label="Nandraj Rathod — Home">
-        <span class="logo-mark">NR</span>
-        <span class="logo-text">nandraj<span class="logo-dot">.</span></span>
+<div class="paper-grain" aria-hidden="true">
+  <svg xmlns="http://www.w3.org/2000/svg">
+    <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" seed="11"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .38  0 0 0 0 .3  0 0 0 -1.6 1.05"/></filter>
+    <rect width="100%" height="100%" filter="url(#paper)" opacity=".35"/>
+  </svg>
+</div>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top">
+      <span class="brand-mark fx grain" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" class="line" style="stroke-width:2.4"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+      </span>
+      <span class="brand-name">Nandraj<span>.</span></span>
+    </a>
+
+    <button class="nav-toggle fx" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+      <svg width="26" height="22" viewBox="0 0 26 22" class="line" style="stroke-width:2.6" aria-hidden="true"><path d="M2 4 C9 2 17 5 24 3M2 11 C10 13 16 9 24 11M2 18 C8 17 18 20 24 18"/></svg>
+    </button>
+
+    <div class="nav-menu" id="navMenu">
+      <ul class="nav-links">
+        <li><a href="#about">About<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path class="line" d="M2 6 C25 2 45 9 70 4 S92 6 98 5" style="stroke:#3AAFC4;stroke-width:3"/></svg></a></li>
+        <li><a href="#skills">Skills<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path class="line" d="M2 6 C25 2 45 9 70 4 S92 6 98 5" style="stroke:#3AAFC4;stroke-width:3"/></svg></a></li>
+        <li><a href="#experience">Experience<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path class="line" d="M2 6 C25 2 45 9 70 4 S92 6 98 5" style="stroke:#3AAFC4;stroke-width:3"/></svg></a></li>
+        <li><a href="#projects">Projects<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path class="line" d="M2 6 C25 2 45 9 70 4 S92 6 98 5" style="stroke:#3AAFC4;stroke-width:3"/></svg></a></li>
+        <li><a href="#certifications">Certifications<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path class="line" d="M2 6 C25 2 45 9 70 4 S92 6 98 5" style="stroke:#3AAFC4;stroke-width:3"/></svg></a></li>
+        <li><a href="#contact">Contact<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path class="line" d="M2 6 C25 2 45 9 70 4 S92 6 98 5" style="stroke:#3AAFC4;stroke-width:3"/></svg></a></li>
+      </ul>
+      <a class="btn btn-sm btn-primary fx grain stipple" href="https://nandraj.github.io/cv.pdf" download>
+        <svg width="20" height="20" viewBox="0 0 24 24" class="line" style="stroke-width:2.3" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+        <span>Download CV</span>
       </a>
-      <nav class="nav-links" id="navLinks" aria-label="Primary">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#certs" class="nav-link">Certifications</a>
-        <a href="#contact" class="nav-link">Contact</a>
-        <a href="cv.pdf" class="btn btn-ghost btn-sm nav-cta" download>Download CV</a>
-      </nav>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
     </div>
-  </header>
+  </nav>
+</header>
 
-  <main id="top">
+<main>
+<!-- ===================== HERO ===================== -->
+<div class="wrap">
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-copy">
+      <span class="tag fx grain rise d1">
+        <svg width="20" height="20" viewBox="0 0 24 24" class="line" style="stroke-width:2.2" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+        Python &amp; Full-Stack AI Developer
+      </span>
 
-    <!-- ============ HERO ============ -->
-    <section class="hero" id="hero">
-      <div class="hero-inner">
-        <div class="hero-copy">
-          <div class="hero-badge reveal">
-            <span class="pulse-dot"></span>
-            // hello_world.py
+      <h1 class="rise d2">
+        Hi, I'm <span class="hl hl-teal hl-under">Nandraj<svg viewBox="0 0 300 30" preserveAspectRatio="none" class="draw" aria-hidden="true"><path d="M4 18 C60 6 110 26 160 14 S250 8 296 16" fill="none" stroke="#3AAFC4" stroke-width="9" stroke-linecap="round" filter="url(#crayon)"/></svg></span>
+        <span class="line2"><span class="hl hl-scribble">Rathod<svg viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path d="M10 30 L290 22 L14 46 L292 40 L18 62 L284 58" fill="none" stroke="#F2C94C" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)"/></svg></span></span>
+      </h1>
+
+      <p class="lead rise d3">I build backends, APIs, automation and analytics tools — and these days, <mark class="marker">AI-ML SaaS products</mark> powered by <mark class="marker">GenAI &amp; RAG</mark>.</p>
+
+      <ul class="stats rise d4">
+        <li class="stat fx stipple"><b data-count="13">13+</b><span>Years in industry</span></li>
+        <li class="stat fx stipple"><b data-count="6">6+</b><span>Years as Python dev</span></li>
+        <li class="stat fx stipple"><b data-count="11">11</b><span>Featured projects</span></li>
+      </ul>
+
+      <div class="ctas rise d5">
+        <a class="btn btn-primary fx grain stipple" href="#projects">
+          <svg width="22" height="22" viewBox="0 0 24 24" class="line" style="stroke-width:2.3" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>
+          <span>View my work</span>
+        </a>
+        <a class="btn btn-ghost fx stipple" href="mailto:rathodnandraj@gmail.com">
+          <svg width="22" height="22" viewBox="0 0 24 24" class="line" style="stroke-width:2.3" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span>Get in touch</span>
+        </a>
+      </div>
+
+      <ul class="social rise d6">
+        <li><a href="https://github.com/Nandraj" target="_blank" rel="noopener" aria-label="GitHub"><svg width="22" height="22" viewBox="0 0 24 24" class="line" style="stroke-width:2" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></a></li>
+        <li><a href="https://in.linkedin.com/in/nandraj-rathod" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" class="line" style="stroke-width:2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></li>
+        <li><a href="mailto:rathodnandraj@gmail.com" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" class="line" style="stroke-width:2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></li>
+        <li><a href="tel:+918511906562" aria-label="Phone"><svg width="22" height="22" viewBox="0 0 24 24" class="line" style="stroke-width:2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a></li>
+      </ul>
+    </div>
+
+    <div class="hero-art rise d3">
+      <div class="stage" id="stage">
+        <svg class="backdrop" viewBox="0 0 400 420" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M60 60 C140 10 300 20 350 80 C400 150 380 300 330 360 C270 420 110 410 60 350 C10 290 -10 120 60 60 Z" fill="#3AAFC4" stroke="#2B2A28" stroke-width="2.6" filter="url(#crayon)"/>
+          <path d="M70 120 L330 90 M60 170 L345 140 M58 220 L350 190 M62 270 L348 240 M80 320 L335 295" stroke="#2B2A28" stroke-width="1.4" stroke-linecap="round" opacity=".28" filter="url(#pencil)"/>
+        </svg>
+        <svg class="sun" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="24" fill="#F2C94C" stroke="#2B2A28" stroke-width="2.6" filter="url(#crayon)"/>
+          <g class="line" filter="url(#pencil)" style="stroke-width:2.4"><path d="M50 8v12M50 80v12M8 50h12M80 50h12M20 20l8 8M72 72l8 8M80 20l-8 8M28 72l-8 8"/></g>
+        </svg>
+
+        <figure class="polaroid fx stipple" id="polaroid">
+          <span class="tape tape-l" aria-hidden="true"></span>
+          <span class="tape tape-r" aria-hidden="true"></span>
+          <div class="photo">
+            <img src="img/nandraj.jpg" alt="Portrait of Nandraj Rathod in a navy blazer, smiling" width="533" height="498">
           </div>
-          <h1 class="hero-title reveal">
-            Nandraj<br />
-            <span class="grad-text">Rathod</span>
-          </h1>
-          <p class="hero-typing reveal" aria-label="Python & Full-Stack Developer, Backend Engineer, AI-ML SaaS Developer">
-            <span id="typed">Python &amp; Full-Stack Developer</span><span class="caret" aria-hidden="true"></span>
-          </p>
-          <p class="hero-sub reveal">
-            Python &amp; full-stack developer with <strong>13+ years of industry experience</strong>,
-            building scalable backends, APIs, automation and analytics solutions with Python,
-            Django, Flask, FastAPI and GCP.
-          </p>
-          <div class="hero-actions reveal">
-            <a href="mailto:rathodnandraj@gmail.com" class="btn btn-primary">Get in touch <span class="btn-arrow" aria-hidden="true">→</span></a>
-            <a href="cv.pdf" class="btn btn-ghost" download>Download CV</a>
+          <svg class="sketch" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M-1.5 1 L101 -1.2 L100.6 101.5 L0.8 100.2 Z" fill="none" stroke="#2B2A28" stroke-width="1.6" vector-effect="non-scaling-stroke" filter="url(#pencil)"/>
+            <path d="M1.5 -2 L99 1.4 L101.8 98.8 L-1.8 101 L-0.5 6" fill="none" stroke="#2B2A28" stroke-width="1.1" opacity=".55" vector-effect="non-scaling-stroke" filter="url(#pencil)"/>
+          </svg>
+          <figcaption>me, mid-deploy <svg width="44" height="18" viewBox="0 0 44 18" class="line" style="stroke-width:2" aria-hidden="true"><path d="M2 10 C8 2 12 16 18 9 S28 3 32 10 S40 14 42 8"/></svg></figcaption>
+        </figure>
+
+        <span class="note" aria-hidden="true">hi, that's me!</span>
+        <svg class="d-arrow" viewBox="0 0 80 70" aria-hidden="true"><g class="line" filter="url(#pencil)" style="stroke-width:2.4"><path d="M6 8 C40 4 62 22 66 58"/><path d="M56 50 L66 60 L72 46"/></g></svg>
+        <svg class="d-braces" viewBox="0 0 90 60" aria-hidden="true"><g class="line" filter="url(#pencil)" style="stroke-width:3;stroke:#1C7487"><path d="M22 6 C12 6 14 22 12 26 C10 30 4 30 4 30 C4 30 10 30 12 34 C14 38 12 54 22 54"/><path d="M68 6 C78 6 76 22 78 26 C80 30 86 30 86 30 C86 30 80 30 78 34 C76 38 78 54 68 54"/><circle cx="36" cy="30" r="2.2" style="fill:#1C7487"/><circle cx="45" cy="30" r="2.2" style="fill:#1C7487"/><circle cx="54" cy="30" r="2.2" style="fill:#1C7487"/></g></svg>
+        <svg class="d-star" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 6 l7 15 16 2 -12 11 3 16 -14-8 -14 8 3-16 -12-11 16-2z" fill="#F4AE9E" stroke="#2B2A28" stroke-width="2.4" stroke-linejoin="round" filter="url(#crayon)"/></svg>
+        <svg class="d-spark" viewBox="0 0 50 50" aria-hidden="true"><g class="line" filter="url(#pencil)" style="stroke-width:2.4"><path d="M25 6v14M25 30v14M6 25h14M30 25h14"/></g></svg>
+        <svg class="d-cup" viewBox="0 0 60 64" aria-hidden="true"><g filter="url(#crayon)"><path d="M10 26 h30 v22 a8 8 0 0 1-8 8 h-14 a8 8 0 0 1-8-8z" fill="#FFFDF6" stroke="#2B2A28" stroke-width="2.4"/><path d="M40 31 c10 0 10 14 0 14" fill="none" stroke="#2B2A28" stroke-width="2.4"/></g><g class="line" filter="url(#pencil)" style="stroke-width:2"><path d="M19 20 c-5-6 5-8 0-15 M30 20 c-5-6 5-8 0-15"/></g></svg>
+      </div>
+
+      <span class="role-badge fx grain stipple">
+        <svg width="22" height="22" viewBox="0 0 24 24" class="line" style="stroke-width:2.2" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>
+        <span>GenAI Consultant</span>
+      </span>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="section">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker"><span class="num"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4 C36 4 42 13 40 24 C38 36 28 42 18 40 C8 38 3 29 5 19 C7 10 15 5 27 7" fill="none" stroke="#F2C94C" stroke-width="4" stroke-linecap="round" filter="url(#crayon)"/></svg>01</span>a little about me</span>
+      <h2>From ledgers to <span class="hl hl-teal hl-under">Python<svg viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18 C60 6 110 26 160 14 S250 8 296 16" fill="none" stroke="#3AAFC4" stroke-width="9" stroke-linecap="round" filter="url(#crayon)"/></svg></span></h2>
+      <p>Thirteen years in industry, six of them writing Python full-time.</p>
+    </header>
+
+    <div class="about-grid">
+      <article class="notebook fx stipple reveal">
+        <div class="holes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        <h3>Hello there!</h3>
+        <p>I'm a Python developer with around <mark class="marker">13 years in industry</mark> and <mark class="marker">6 years as a Python developer</mark>. My focus is backend and web development, plus web scraping, automation and analytics.</p>
+        <p>On the backend I work with Flask, FastAPI, SQL, ORMs, database design, GCP and RESTful APIs. On the frontend: HTML, CSS, Bootstrap, JavaScript and React. Day to day I live in Git, Linux and Jira.</p>
+        <p>Lately I've been bringing <mark class="marker">GenAI</mark> into SaaS products, working with LLMs, RAG pipelines and LangChain.</p>
+      </article>
+
+      <div>
+        <div class="stickies">
+          <div class="sticky fx grain stipple reveal">
+            <span class="tape tape-c teal" aria-hidden="true"></span>
+            <svg class="ico" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><g class="line"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></svg>
+            <h3>based in</h3>
+            <p>Rajkot, Gujarat, India</p>
           </div>
-          <ul class="hero-stats reveal">
-            <li>
-              <span class="stat-num" data-count="13">0</span><span class="stat-plus">+</span>
-              <span class="stat-label">Years in Industry</span>
-            </li>
-            <li>
-              <span class="stat-num" data-count="6">0</span><span class="stat-plus">+</span>
-              <span class="stat-label">Years as Python Dev</span>
-            </li>
-            <li>
-              <span class="stat-num" data-count="10">0</span><span class="stat-plus">+</span>
-              <span class="stat-label">Projects Shipped</span>
-            </li>
-            <li>
-              <span class="stat-num" data-count="5">0</span><span class="stat-plus">+</span>
-              <span class="stat-label">Certifications</span>
-            </li>
+          <div class="sticky fx grain stipple reveal">
+            <span class="tape tape-c" aria-hidden="true"></span>
+            <svg class="ico" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><g class="line"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></g></svg>
+            <h3>currently</h3>
+            <p>Python · GCP · GenAI Consultant at SecureKloud, Chennai</p>
+          </div>
+          <div class="sticky fx grain stipple reveal">
+            <span class="tape tape-c sage" aria-hidden="true"></span>
+            <svg class="ico" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><g class="line"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></g></svg>
+            <h3>focus</h3>
+            <p>Backends, APIs, cloud, automation &amp; GenAI</p>
+          </div>
+          <div class="sticky fx grain stipple reveal">
+            <span class="tape tape-c peach" aria-hidden="true"></span>
+            <svg class="ico" width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><g class="line"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/><path d="M5 3v4M3 5h4"/></g></svg>
+            <h3>exploring</h3>
+            <p>GenAI, agents &amp; related concepts</p>
+          </div>
+        </div>
+
+        <div class="soft reveal">
+          <h3>things teammates can count on —</h3>
+          <ul class="chips">
+            <li class="chip">Communication</li>
+            <li class="chip">Time Management</li>
+            <li class="chip">Versatility</li>
+            <li class="chip">Teamwork</li>
+            <li class="chip">Agile</li>
           </ul>
         </div>
-
-        <div class="hero-visual reveal">
-          <div class="photo-frame" id="photoFrame">
-            <img src="nr.jpg" alt="Nandraj Rathod" class="photo" loading="eager" />
-            <div class="photo-ring"></div>
-          </div>
-          <span class="float-chip chip-1">Python</span>
-          <span class="float-chip chip-2">Flask / FastAPI</span>
-          <span class="float-chip chip-3">GCP</span>
-          <span class="float-chip chip-4">GenAI</span>
-          <span class="float-chip chip-5">AI-ML SaaS</span>
-        </div>
       </div>
-      <div class="hero-scroll" aria-hidden="true">
-        <span></span>
-        <span class="hero-scroll-label">Scroll</span>
-      </div>
-    </section>
-
-    <!-- ============ ABOUT ============ -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-num">01</span>
-          <h2 class="section-title">About <span class="grad-text">Me</span></h2>
-        </div>
-        <div class="about-grid">
-          <div class="about-copy reveal">
-            <p class="lead">
-              I am passionate about software development and eager to explore new technologies.
-              With 13+ years of industry experience — including 6 years as a Python Developer —
-              I have specialized in backend and web development, while also working on web scraping,
-              automation and analytics.
-            </p>
-            <p>
-              I bring a strong understanding of full-stack web development, with deep expertise in
-              backend technologies like <strong>Flask, FastAPI, SQL, ORM, database design, GCP and RESTful APIs</strong>,
-              alongside working knowledge of frontend tools such as <strong>HTML, CSS, Bootstrap, JavaScript and React</strong>.
-              I'm proficient in <strong>Git, Linux and Jira</strong>, and I bring both technical depth and strong
-              communication skills to cross-functional teams. I've also been working with GenAI — building with
-              <strong>LLMs, RAG pipelines and LangChain</strong> in production SaaS products.
-            </p>
-            <div class="about-facts">
-              <div class="fact">
-                <span class="fact-icon">📍</span>
-                <span>Rajkot, Gujarat, India</span>
-              </div>
-              <div class="fact">
-                <span class="fact-icon">💼</span>
-                <span>Backend · GenAI · Automation · Analytics</span>
-              </div>
-              <div class="fact">
-                <span class="fact-icon">🚀</span>
-                <span>Comfortable with new tech — always trying it out</span>
-              </div>
-              <div class="fact">
-                <span class="fact-icon">💼</span>
-                <span>Current role: Python · GCP · GenAI Consultant — SecureKloud Tech. Ltd., Chennai</span>
-              </div>
-              <div class="fact">
-                <span class="fact-icon">⚙️</span>
-                <span>Core focus: Python backend &amp; APIs — Flask · FastAPI · GCP · SQLAlchemy</span>
-              </div>
-              <div class="fact">
-                <span class="fact-icon">🔌</span>
-                <span>Bonus skills: Web scraping · Automation · Data analytics — Selenium · BeautifulSoup · Pandas · Matplotlib</span>
-              </div>
-            </div>
-            <ul class="soft-skills">
-              <li>Communication</li>
-              <li>Time Management</li>
-              <li>Versatility</li>
-              <li>Teamwork</li>
-              <li>Agile</li>
-            </ul>
-          </div>
-          <div class="about-card reveal">
-            <h3 class="about-card-title">Contact</h3>
-            <ul class="contact-list">
-              <li>
-                <span class="contact-ico" aria-hidden="true">📞</span>
-                <span><small>Cell &nbsp;</small><a href="tel:+918511906562">+91 851190 6562</a></span>
-              </li>
-              <li>
-                <span class="contact-ico" aria-hidden="true">✉️</span>
-                <span><small>Email &nbsp;</small><a href="mailto:rathodnandraj@gmail.com">rathodnandraj@gmail.com</a></span>
-              </li>
-              <li>
-                <span class="contact-ico" aria-hidden="true">💼</span>
-                <span><small>LinkedIn &nbsp;</small><a href="https://in.linkedin.com/in/nandraj-rathod" target="_blank" rel="noopener">@nandraj-rathod</a></span>
-              </li>
-              <li>
-                <span class="contact-ico" aria-hidden="true">📍</span>
-                <span><small>Address &nbsp;</small>Rajkot-360002, Gujarat, India</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SKILLS ============ -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-num">02</span>
-          <h2 class="section-title">Skills &amp; <span class="grad-text">Toolbox</span></h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-panel reveal">
-            <h3 class="skill-panel-title">Languages</h3>
-            <div class="skill-bars">
-              <div class="skill-bar"><span class="skill-name">Python</span><span class="bar"><span class="bar-fill" style="--fill:95%"></span></span><span class="skill-val">95%</span></div>
-              <div class="skill-bar"><span class="skill-name">JavaScript</span><span class="bar"><span class="bar-fill" style="--fill:78%"></span></span><span class="skill-val">78%</span></div>
-              <div class="skill-bar"><span class="skill-name">SQL</span><span class="bar"><span class="bar-fill" style="--fill:85%"></span></span><span class="skill-val">85%</span></div>
-              <div class="skill-bar"><span class="skill-name">HTML</span><span class="bar"><span class="bar-fill" style="--fill:90%"></span></span><span class="skill-val">90%</span></div>
-              <div class="skill-bar"><span class="skill-name">CSS</span><span class="bar"><span class="bar-fill" style="--fill:85%"></span></span><span class="skill-val">85%</span></div>
-            </div>
-          </div>
-
-          <div class="skill-panel reveal">
-            <h3 class="skill-panel-title">Frameworks &amp; Tools</h3>
-            <div class="skill-bars">
-              <div class="skill-bar"><span class="skill-name">Django</span><span class="bar"><span class="bar-fill" style="--fill:90%"></span></span><span class="skill-val">90%</span></div>
-              <div class="skill-bar"><span class="skill-name">Flask / FastAPI</span><span class="bar"><span class="bar-fill" style="--fill:90%"></span></span><span class="skill-val">90%</span></div>
-              <div class="skill-bar"><span class="skill-name">GCP / AWS </span><span class="bar"><span class="bar-fill" style="--fill:78%"></span></span><span class="skill-val">78%</span></div>
-              <div class="skill-bar"><span class="skill-name">MySQL / Postgres</span><span class="bar"><span class="bar-fill" style="--fill:82%"></span></span><span class="skill-val">82%</span></div>
-              <div class="skill-bar"><span class="skill-name">Pandas · NumPy · Matplotlib</span><span class="bar"><span class="bar-fill" style="--fill:75%"></span></span><span class="skill-val">75%</span></div>
-              <div class="skill-bar"><span class="skill-name">Selenium · BS4 · Git</span><span class="bar"><span class="bar-fill" style="--fill:80%"></span></span><span class="skill-val">80%</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="skill-chips reveal">
-          <h3 class="skill-panel-title">Tech <span class="grad-text">Stack</span></h3>
-          <div class="skill-cats">
-            <div class="skill-cat">
-              <h4 class="skill-cat-title">Backend &amp; APIs</h4>
-              <div class="chips">
-                <span class="chip">Django</span>
-                <span class="chip">Flask</span>
-                <span class="chip">FastAPI</span>
-                <span class="chip">RESTful APIs</span>
-                <span class="chip">Serverless</span>
-                <span class="chip">Micro-services</span>
-                <span class="chip">Application design</span>
-              </div>
-            </div>
-            <div class="skill-cat">
-              <h4 class="skill-cat-title">Databases &amp; Data</h4>
-              <div class="chips">
-                <span class="chip">SQL</span>
-                <span class="chip">MySQL</span>
-                <span class="chip">PostgreSQL</span>
-                <span class="chip">ORM</span>
-                <span class="chip">SQLAlchemy</span>
-                <span class="chip">DB Design</span>
-                <span class="chip">Pandas</span>
-                <span class="chip">Matplotlib</span>
-                <span class="chip">Data Analytics</span>
-              </div>
-            </div>
-            <div class="skill-cat">
-              <h4 class="skill-cat-title">Cloud &amp; Infra</h4>
-              <div class="chips">
-                <span class="chip">GCP</span>
-                <span class="chip">AWS</span>
-                <span class="chip">Linux</span>
-                <span class="chip">Git</span>
-                <span class="chip">Version Control</span>
-                <span class="chip">Jira</span>
-                <span class="chip">Agile</span>
-              </div>
-            </div>
-            <div class="skill-cat">
-              <h4 class="skill-cat-title">Frontend</h4>
-              <div class="chips">
-                <span class="chip">HTML</span>
-                <span class="chip">CSS</span>
-                <span class="chip">Bootstrap</span>
-                <span class="chip">JavaScript</span>
-                <span class="chip">jQuery</span>
-                <span class="chip">React (basic)</span>
-              </div>
-            </div>
-            <div class="skill-cat">
-              <h4 class="skill-cat-title">Automation &amp; Scraping</h4>
-              <div class="chips">
-                <span class="chip">Selenium</span>
-                <span class="chip">BeautifulSoup</span>
-                <span class="chip">PyQt5</span>
-                <span class="chip">Eel</span>
-                <span class="chip">Nativescript</span>
-                <span class="chip">Web Scraping</span>
-              </div>
-            </div>
-            <div class="skill-cat">
-              <h4 class="skill-cat-title">AI / ML Exposure</h4>
-              <div class="chips">
-                <span class="chip">GenAI</span>
-                <span class="chip">LLM</span>
-                <span class="chip">RAG</span>
-                <span class="chip">LangChain</span>
-                <span class="chip">ML models</span>
-                <span class="chip">Kaggle projects</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ EXPERIENCE ============ -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-num">03</span>
-          <h2 class="section-title">Work <span class="grad-text">Experience</span></h2>
-        </div>
-        <ol class="timeline">
-          <li class="timeline-item reveal">
-            <div class="timeline-card">
-              <div class="timeline-top">
-                <div>
-                  <h3 class="timeline-role">Python · AWS &amp; GenAI Consultant — Backend Services</h3>
-                  <p class="timeline-org">SecureKloud Tech. Ltd., Chennai</p>
-                </div>
-                <span class="timeline-date">Apr 2025 → Present</span>
-              </div>
-              <p class="timeline-desc">Backend development for AI-ML SaaS products with Python, Flask, GCP and GenAI — designing and shipping RESTful APIs and micro-services.</p>
-              <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">GCP</span><span class="chip">GenAI</span><span class="chip">RAG</span><span class="chip">REST API</span></div>
-            </div>
-          </li>
-          <li class="timeline-item reveal">
-            <div class="timeline-card">
-              <div class="timeline-top">
-                <div>
-                  <h3 class="timeline-role">Sr. Software Engineer</h3>
-                  <p class="timeline-org">Armakuni India Pvt. Ltd., Ahmedabad</p>
-                </div>
-                <span class="timeline-date">Dec 2024 → Mar 2025</span>
-              </div>
-              <p class="timeline-desc">Senior-level engineering role with deep focus on backend reliability, performance and collaboration in a dynamic product environment.</p>
-              <div class="chips"><span class="chip">Python</span><span class="chip">AWS</span><span class="chip">GenAI</span><span class="chip">REST API</span></div>
-            </div>
-          </li>
-          <li class="timeline-item reveal">
-            <div class="timeline-card">
-              <div class="timeline-top">
-                <div>
-                  <h3 class="timeline-role">Lead Associate — Data Analytics &amp; Backend Developer</h3>
-                  <p class="timeline-org">SecureKloud Tech. Ltd., Chennai</p>
-                </div>
-                <span class="timeline-date">Nov 2021 → Dec 2024</span>
-              </div>
-              <p class="timeline-desc">Python developer &amp; analyst on Google benchmarking projects and AI-ML SaaS products: doc parsing &amp; classification, custom ML models, LLM integration, GCP/AWS/Azure APIs, and benchmarking metrics (Precision, Recall, F1) from structured reporting pipelines.</p>
-              <div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">GCP SDK</span><span class="chip">boto3</span><span class="chip">Azure SDK</span><span class="chip">requests</span></div>
-            </div>
-          </li>
-          <li class="timeline-item reveal">
-            <div class="timeline-card">
-              <div class="timeline-top">
-                <div>
-                  <h3 class="timeline-role">Freelance Python Developer</h3>
-                  <p class="timeline-org">Independent</p>
-                </div>
-                <span class="timeline-date">Jan 2020 → Nov 2021</span>
-              </div>
-              <p class="timeline-desc">End-to-end delivery of Python projects — web apps, data tools and automation for clients.</p>
-              <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">MySQL</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
-            </div>
-          </li>
-          <li class="timeline-item reveal">
-            <div class="timeline-card">
-              <div class="timeline-top">
-                <div>
-                  <h3 class="timeline-role">GST Consultant</h3>
-                  <p class="timeline-org">Hiren Thakker &amp; Associates, CA</p>
-                </div>
-                <span class="timeline-date">Nov 2016 → Dec 2019</span>
-              </div>
-              <p class="timeline-desc">Client consultation and relationship management in the GST domain — the foundation for my GST tooling projects (GST Auto, GST Task Manager, GSTIndia).</p>
-              <div class="chips"><span class="chip">Consulting</span><span class="chip">GST</span><span class="chip">Selenium</span></div>
-            </div>
-          </li>
-          <li class="timeline-item reveal">
-            <div class="timeline-card">
-              <div class="timeline-top">
-                <div>
-                  <h3 class="timeline-role">Article Assistant</h3>
-                  <p class="timeline-org">Hiren Thakker &amp; Associates, CA</p>
-                </div>
-                <span class="timeline-date">Feb 2013 → Feb 2016</span>
-              </div>
-              <p class="timeline-desc">Early career exposure to compliance and documentation — trained in attention to detail and precise communication.</p>
-              <div class="chips"><span class="chip">Accounting</span><span class="chip">Auditing</span><span class="chip">Corporate Law</span></div>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-num">04</span>
-          <h2 class="section-title">Selected <span class="grad-text">Projects</span></h2>
-          <p class="section-sub reveal">From production e-commerce to AI benchmarking pipelines — explore my open-source work on GitHub.</p>
-        </div>
-        <div class="projects-grid">
-          <article class="project-card featured reveal">
-            <div class="project-icon" aria-hidden="true">🛒</div>
-            <div class="project-body">
-              <h3 class="project-name">Stylista Fashion Shop</h3>
-              <p class="project-desc">Single-vendor e-commerce platform with a Flask backend, MySQL database and RESTful APIs.</p>
-              <div class="chips"><span class="chip">Flask</span><span class="chip">SQLAlchemy</span><span class="chip">MySQL</span><span class="chip">JS</span><span class="chip">jQuery</span></div>
-              <div class="project-links"><a href="https://stylista007.in/" target="_blank" rel="noopener">stylista007.in</a><a href="https://github.com/Nandraj" target="_blank" rel="noopener">GitHub →</a></div>
-            </div>
-          </article>
-          <article class="project-card featured reveal">
-            <div class="project-icon" aria-hidden="true">✅</div>
-            <div class="project-body">
-              <h3 class="project-name">Robbin</h3>
-              <p class="project-desc">Task/work-management web solution for finance and legal consultants, built on Django + PostgreSQL.</p>
-              <div class="chips"><span class="chip">Django</span><span class="chip">PostgreSQL</span><span class="chip">Bootstrap</span><span class="chip">OOPs</span></div>
-              <div class="project-links"><a href="https://github.com/Nandraj/Robbin" target="_blank" rel="noopener">GitHub →</a></div>
-            </div>
-          </article>
-          <article class="project-card featured reveal">
-            <div class="project-icon" aria-hidden="true">📱</div>
-            <div class="project-body">
-              <h3 class="project-name">3R Kids Mobile App</h3>
-              <p class="project-desc">Interactive multilingual education app for kindergarten children, cross-platform via Nativescript.</p>
-              <div class="chips"><span class="chip">JavaScript</span><span class="chip">Nativescript</span><span class="chip">CSS</span><span class="chip">XML</span></div>
-              <div class="project-links"><a href="https://github.com/Nandraj/ThreeR_Kids_Nativescript_App" target="_blank" rel="noopener">GitHub →</a></div>
-            </div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-icon" aria-hidden="true">🧾</div>
-            <div class="project-body">
-              <h3 class="project-name">GST Auto</h3>
-              <p class="project-desc">GST client data access and auto-login desktop tool with Selenium — shipped in PyQt5 and Eel versions.</p>
-              <div class="chips"><span class="chip">Python</span><span class="chip">PyQt5</span><span class="chip">Eel</span><span class="chip">Selenium</span></div>
-              <div class="project-links"><a href="https://github.com/Nandraj/GST_Auto_PyQt" target="_blank" rel="noopener">GitHub →</a></div>
-            </div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-icon" aria-hidden="true">🗂️</div>
-            <div class="project-body">
-              <h3 class="project-name">NR GST Tools</h3>
-              <p class="project-desc">Flask toolkit for GST workflows — Excel-to-JSON conversion and Excel reformatting.</p>
-              <div class="chips"><span class="chip">Flask</span><span class="chip">MySQL</span><span class="chip">Bootstrap</span><span class="chip">jQuery</span></div>
-              <div class="project-links"><a href="https://github.com/Nandraj/GSTIndia/tree/master/GST_Tools_Flask_App" target="_blank" rel="noopener">GitHub →</a></div>
-            </div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-icon" aria-hidden="true">📊</div>
-            <div class="project-body">
-              <h3 class="project-name">Google Benchmarking Projects</h3>
-              <p class="project-desc">Doc parsing, classification, custom ML models and LLM integration at scale — GCP/AWS/Azure via REST APIs &amp; SDKs.</p>
-              <div class="chips"><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">GCP SDK</span><span class="chip">boto3</span><span class="chip">Azure SDK</span></div>
-              <div class="project-links"><span class="project-links-muted">Internal project</span></div>
-            </div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-icon" aria-hidden="true">🤖</div>
-            <div class="project-body">
-              <h3 class="project-name">AI-ML SaaS Products</h3>
-              <p class="project-desc">Backend services with Flask, FastAPI, GCP and GenAI/RAG — including web scraping pipelines for ML teams.</p>
-              <div class="chips"><span class="chip">Flask</span><span class="chip">FastAPI</span><span class="chip">SQLAlchemy</span><span class="chip">GCP</span><span class="chip">GenAI</span><span class="chip">RAG</span></div>
-              <div class="project-links"><span class="project-links-muted">Internal project</span></div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CERTIFICATIONS ============ -->
-    <section class="section" id="certs">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-num">05</span>
-          <h2 class="section-title">Certifications &amp; <span class="grad-text">Education</span></h2>
-        </div>
-
-        <div class="certs-grid">
-          <div class="cert-card reveal">
-            <div class="cert-logo" aria-hidden="true">🏆</div>
-            <h3 class="cert-name">Kaggle</h3>
-            <p class="cert-detail">Python · Data Visualization · SQL</p>
-          </div>
-          <div class="cert-card reveal">
-            <div class="cert-logo" aria-hidden="true">🎓</div>
-            <h3 class="cert-name">FreeCodeCamp</h3>
-            <p class="cert-detail">Responsive Web Design</p>
-          </div>
-          <div class="cert-card reveal">
-            <div class="cert-logo" aria-hidden="true">📚</div>
-            <h3 class="cert-name">DataCamp</h3>
-            <p class="cert-detail">Python · SQL · Git · Shell</p>
-          </div>
-          <div class="cert-card reveal">
-            <div class="cert-logo" aria-hidden="true">📱</div>
-            <h3 class="cert-name">SoloLearn</h3>
-            <p class="cert-detail">Python · HTML · JavaScript</p>
-          </div>
-          <div class="cert-card reveal">
-            <div class="cert-logo" aria-hidden="true">🎧</div>
-            <h3 class="cert-name">Udemy</h3>
-            <p class="cert-detail">Python · Python-OOP · Flask</p>
-          </div>
-        </div>
-
-        <div class="edu-grid">
-          <div class="edu-card reveal">
-            <div class="edu-icon" aria-hidden="true">⚖️</div>
-            <div>
-              <h3 class="edu-name">CA(I)</h3>
-              <p class="edu-org">The Institute of Chartered Accountants of India (ICAI)</p>
-              <span class="edu-date">2011 → 2016</span>
-            </div>
-          </div>
-          <div class="edu-card reveal">
-            <div class="edu-icon" aria-hidden="true">📜</div>
-            <div>
-              <h3 class="edu-name">CS(E)</h3>
-              <p class="edu-org">The Institute of Company Secretaries of India (ICSI)</p>
-              <span class="edu-date">2013 → 2014</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-num">06</span>
-          <h2 class="section-title">Let's <span class="grad-text">Connect</span></h2>
-          <p class="section-sub reveal">
-            Drop me an email if I can help you with anything.
-          </p>
-        </div>
-
-        <div class="contact-grid">
-          <form class="contact-form reveal" id="contactForm" novalidate>
-            <label class="field">
-              <span class="field-label">Name</span>
-              <input type="text" name="name" placeholder="Your name" required />
-            </label>
-            <label class="field">
-              <span class="field-label">Email</span>
-              <input type="email" name="email" placeholder="you@example.com" required />
-            </label>
-            <label class="field">
-              <span class="field-label">Message</span>
-              <textarea name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
-            </label>
-            <button type="submit" class="btn btn-primary btn-block">Send Message <span class="btn-arrow" aria-hidden="true">→</span></button>
-            <p class="form-note" id="formNote" role="status"></p>
-          </form>
-
-          <div class="socials reveal">
-            <a class="social-card" href="mailto:rathodnandraj@gmail.com">
-              <span class="social-icon" aria-hidden="true">✉️</span>
-              <span class="social-name">Email</span>
-              <span class="social-handle">rathodnandraj@gmail.com</span>
-            </a>
-            <a class="social-card" href="tel:+918511906562">
-              <span class="social-icon" aria-hidden="true">☎️</span>
-              <span class="social-name">Phone</span>
-              <span class="social-handle">+91 851190 6562</span>
-            </a>
-            <a class="social-card" href="https://github.com/Nandraj" target="_blank" rel="noopener">
-              <span class="social-icon" aria-hidden="true">⚔️</span>
-              <span class="social-name">GitHub</span>
-              <span class="social-handle">github.com/Nandraj</span>
-            </a>
-            <a class="social-card" href="https://in.linkedin.com/in/nandraj-rathod" target="_blank" rel="noopener">
-              <span class="social-icon" aria-hidden="true">💼</span>
-              <span class="social-name">LinkedIn</span>
-              <span class="social-handle">in.linkedin.com/in/nandraj-rathod</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span class="footer-logo">nandraj<span class="logo-dot">.</span></span>
-      <p class="footer-text">© <span id="year">2026</span> Nandraj Rathod. Built with Python energy.</p>
-      <a class="footer-top" href="#top" aria-label="Back to top">↑</a>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <script src="js/app.js"></script>
+<!-- ===================== SKILLS ===================== -->
+<section id="skills" class="section">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker"><span class="num"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4 C36 4 42 13 40 24 C38 36 28 42 18 40 C8 38 3 29 5 19 C7 10 15 5 27 7" fill="none" stroke="#3AAFC4" stroke-width="4" stroke-linecap="round" filter="url(#crayon)"/></svg>02</span>my toolbox</span>
+      <h2>Skills I've <span class="hl hl-scribble">sharpened<svg viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path d="M10 30 L290 22 L14 46 L292 40 L18 62 L284 58" fill="none" stroke="#F2C94C" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)"/></svg></span></h2>
+      <p>The languages and tools I reach for most, and how comfortable I am with each.</p>
+    </header>
+
+    <div class="skill-cards">
+      <div class="card fx stipple reveal">
+        <h3><svg width="28" height="28" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>Languages</h3>
+        <ul class="bars">
+          <li><div class="bar-top"><span>Python</span><span>95%</span></div><div class="track" role="img" aria-label="Python 95%"><div class="fill" style="--v:95%"></div></div></li>
+          <li><div class="bar-top"><span>JavaScript</span><span>89%</span></div><div class="track" role="img" aria-label="JavaScript 89%"><div class="fill" style="--v:89%"></div></div></li>
+          <li><div class="bar-top"><span>SQL</span><span>85%</span></div><div class="track" role="img" aria-label="SQL 85%"><div class="fill" style="--v:85%"></div></div></li>
+          <li><div class="bar-top"><span>HTML</span><span>90%</span></div><div class="track" role="img" aria-label="HTML 90%"><div class="fill" style="--v:90%"></div></div></li>
+          <li><div class="bar-top"><span>CSS</span><span>85%</span></div><div class="track" role="img" aria-label="CSS 85%"><div class="fill" style="--v:85%"></div></div></li>
+        </ul>
+      </div>
+      <div class="card fx stipple reveal">
+        <h3><svg width="28" height="28" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>Frameworks &amp; Tools</h3>
+        <ul class="bars">
+          <li><div class="bar-top"><span>Flask / FastAPI</span><span>90%</span></div><div class="track" role="img" aria-label="Flask and FastAPI 90%"><div class="fill" style="--v:90%"></div></div></li>
+          <li><div class="bar-top"><span>MySQL / Postgres</span><span>82%</span></div><div class="track" role="img" aria-label="MySQL and Postgres 82%"><div class="fill" style="--v:82%"></div></div></li>
+          <li><div class="bar-top"><span>GCP / AWS</span><span>78%</span></div><div class="track" role="img" aria-label="GCP and AWS 78%"><div class="fill" style="--v:78%"></div></div></li>
+          <li><div class="bar-top"><span>Django</span><span>90%</span></div><div class="track" role="img" aria-label="Django 90%"><div class="fill" style="--v:90%"></div></div></li>
+          <li><div class="bar-top"><span>Selenium / BS4 / Git</span><span>80%</span></div><div class="track" role="img" aria-label="Selenium, BeautifulSoup and Git 80%"><div class="fill" style="--v:80%"></div></div></li>
+          <li><div class="bar-top"><span>Pandas / NumPy / Matplotlib</span><span>75%</span></div><div class="track" role="img" aria-label="Pandas, NumPy and Matplotlib 75%"><div class="fill" style="--v:75%"></div></div></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="stack-title reveal">The tech stack, by area</h3>
+    <div class="stack-grid">
+      <div class="card stack-card fx stipple reveal">
+        <div class="ico-wrap fx grain"><svg width="28" height="28" viewBox="0 0 24 24" class="line" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></div>
+        <h4>Backend &amp; APIs</h4>
+        <ul class="chips"><li class="chip">Python</li><li class="chip">Django</li><li class="chip">Flask</li><li class="chip">FastAPI</li><li class="chip">REST APIs</li><li class="chip">SQLAlchemy</li></ul>
+      </div>
+      <div class="card stack-card fx stipple reveal">
+        <div class="ico-wrap fx grain"><svg width="28" height="28" viewBox="0 0 24 24" class="line" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/></svg></div>
+        <h4>Databases &amp; Data</h4>
+        <ul class="chips"><li class="chip">SQL</li><li class="chip">MySQL</li><li class="chip">PostgreSQL</li><li class="chip">Pandas</li><li class="chip">NumPy</li><li class="chip">Matplotlib</li></ul>
+      </div>
+      <div class="card stack-card fx stipple reveal">
+        <div class="ico-wrap fx grain"><svg width="28" height="28" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></div>
+        <h4>Cloud &amp; Infra</h4>
+        <ul class="chips"><li class="chip">GCP</li><li class="chip">AWS</li><li class="chip">Linux</li><li class="chip">Git</li><li class="chip">Jira</li></ul>
+      </div>
+      <div class="card stack-card fx stipple reveal">
+        <div class="ico-wrap fx grain"><svg width="28" height="28" viewBox="0 0 24 24" class="line" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h4>Frontend</h4>
+        <ul class="chips"><li class="chip">HTML</li><li class="chip">CSS</li><li class="chip">Bootstrap</li><li class="chip">JavaScript</li><li class="chip">React</li><li class="chip">jQuery</li></ul>
+      </div>
+      <div class="card stack-card fx stipple reveal">
+        <div class="ico-wrap fx grain"><svg width="28" height="28" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <h4>Automation &amp; Scraping</h4>
+        <ul class="chips"><li class="chip">Selenium</li><li class="chip">BeautifulSoup</li><li class="chip">PyQt5</li><li class="chip">Eel</li></ul>
+      </div>
+      <div class="card stack-card fx stipple reveal">
+        <div class="ico-wrap fx grain"><svg width="28" height="28" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/><path d="M5 3v4M3 5h4"/></svg></div>
+        <h4>AI / ML Exposure</h4>
+        <ul class="chips"><li class="chip">LLMs</li><li class="chip">RAG</li><li class="chip">LangChain</li><li class="chip">ML models</li><li class="chip">Document parsing</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience" class="section">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker"><span class="num"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4 C36 4 42 13 40 24 C38 36 28 42 18 40 C8 38 3 29 5 19 C7 10 15 5 27 7" fill="none" stroke="#F4AE9E" stroke-width="4" stroke-linecap="round" filter="url(#crayon)"/></svg>03</span>the journey so far</span>
+      <h2>Where I've <span class="hl hl-teal hl-under">worked<svg viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18 C60 6 110 26 160 14 S250 8 296 16" fill="none" stroke="#3AAFC4" stroke-width="9" stroke-linecap="round" filter="url(#crayon)"/></svg></span></h2>
+      <p>A chartered accountancy start, a freelance leap, and then all-in on Python.</p>
+    </header>
+
+    <ol class="timeline">
+      <li class="t-item reveal">
+        <span class="t-dot fx grain" aria-hidden="true"></span>
+        <article class="card t-card fx stipple">
+          <span class="now fx grain">now!</span>
+          <span class="t-date">Apr 2025 – Present</span>
+          <h3>Python · AWS &amp; GenAI Consultant</h3>
+          <p class="t-co">SecureKloud Tech. Ltd. <span>· Chennai</span></p>
+          <p class="desc">Backend development for AI-ML SaaS products, building RESTful APIs and microservices.</p>
+        </article>
+      </li>
+      <li class="t-item reveal">
+        <span class="t-dot fx grain" aria-hidden="true"></span>
+        <article class="card t-card fx stipple">
+          <span class="t-date">Dec 2024 – Mar 2025</span>
+          <h3>Sr. Software Engineer</h3>
+          <p class="t-co">Armakuni India Pvt. Ltd. <span>· Ahmedabad</span></p>
+          <p class="desc">Worked on backend reliability and performance.</p>
+        </article>
+      </li>
+      <li class="t-item reveal">
+        <span class="t-dot fx grain" aria-hidden="true"></span>
+        <article class="card t-card fx stipple">
+          <span class="t-date">Nov 2021 – Dec 2024</span>
+          <h3>Lead Associate — Data Analytics &amp; Backend Developer</h3>
+          <p class="t-co">SecureKloud Tech. Ltd. <span>· Chennai</span></p>
+          <p class="desc">Google benchmarking projects: document parsing, ML models, LLM integration, cloud APIs and benchmarking metrics.</p>
+        </article>
+      </li>
+      <li class="t-item reveal">
+        <span class="t-dot fx grain" aria-hidden="true"></span>
+        <article class="card t-card fx stipple">
+          <span class="t-date">Jan 2020 – Nov 2021</span>
+          <h3>Freelance Python Developer</h3>
+          <p class="t-co">Independent</p>
+          <p class="desc">Built end-to-end web apps, data tools and automation for clients.</p>
+        </article>
+      </li>
+      <li class="t-item reveal">
+        <span class="t-dot fx grain" aria-hidden="true"></span>
+        <article class="card t-card fx stipple">
+          <span class="t-date">Nov 2016 – Dec 2019</span>
+          <h3>GST Consultant</h3>
+          <p class="t-co">Hiren Thakker &amp; Associates, CA</p>
+          <p class="desc">Advised clients on GST.</p>
+        </article>
+      </li>
+      <li class="t-item reveal">
+        <span class="t-dot fx grain" aria-hidden="true"></span>
+        <article class="card t-card fx stipple">
+          <span class="t-date">Feb 2013 – Feb 2016</span>
+          <h3>Article Assistant</h3>
+          <p class="t-co">Hiren Thakker &amp; Associates, CA</p>
+          <p class="desc">Early training in compliance and documentation.</p>
+        </article>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects" class="section">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker"><span class="num"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4 C36 4 42 13 40 24 C38 36 28 42 18 40 C8 38 3 29 5 19 C7 10 15 5 27 7" fill="none" stroke="#9CC7A4" stroke-width="4" stroke-linecap="round" filter="url(#crayon)"/></svg>04</span>things I've built</span>
+      <h2>Featured <span class="hl hl-scribble">projects<svg viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path d="M10 30 L290 22 L14 46 L292 40 L18 62 L284 58" fill="none" stroke="#F2C94C" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)"/></svg></span></h2>
+      <p>Products, tools and apps, from e-commerce to GST automation to GenAI.</p>
+    </header>
+
+    <div class="projects">
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></g></svg></div>
+        <div class="proj-body">
+          <h3>Stylista Fashion Shop</h3>
+          <p>A single-vendor e-commerce platform for fashion retail.</p>
+          <ul class="chips"><li class="chip">Flask</li><li class="chip">MySQL</li><li class="chip">SQLAlchemy</li><li class="chip">JavaScript</li><li class="chip">jQuery</li></ul>
+          <div class="proj-links">
+            <a class="btn btn-sm btn-primary fx grain stipple" href="https://stylista007.in/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Live site</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></g></svg></div>
+        <div class="proj-body">
+          <h3>Robbin</h3>
+          <p>A task and work-management app for finance and legal consultants.</p>
+          <ul class="chips"><li class="chip">Django</li><li class="chip">PostgreSQL</li><li class="chip">Bootstrap</li><li class="chip">OOP</li></ul>
+          <div class="proj-links">
+            <a class="btn btn-sm btn-ghost fx stipple" href="https://github.com/Nandraj/Robbin" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4M8 15v2M16 15v2"/></g></svg></div>
+        <div class="proj-body">
+          <h3>GST Auto</h3>
+          <p>A desktop tool for GST data access with auto-login.</p>
+          <ul class="chips"><li class="chip">Python</li><li class="chip">PyQt5</li><li class="chip">Eel</li><li class="chip">Selenium</li></ul>
+          <div class="proj-links">
+            <a class="btn btn-sm btn-ghost fx stipple" href="https://github.com/Nandraj/GST_Auto_PyQt" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><span class="stamp">Internal</span><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><path d="M3 3v18h18M18 17V9M13 17V5M8 17v-3"/></g></svg></div>
+        <div class="proj-body">
+          <h3>Google Benchmarking Projects</h3>
+          <p>Document parsing and classification, ML models and LLM integration.</p>
+          <ul class="chips"><li class="chip">Pandas</li><li class="chip">NumPy</li><li class="chip">GCP SDK</li><li class="chip">boto3</li><li class="chip">Azure SDK</li></ul>
+        </div>
+      </article>
+
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><span class="stamp">Internal</span><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/><path d="M5 3v4M3 5h4M19 17v4M17 19h4"/></g></svg></div>
+        <div class="proj-body">
+          <h3>AI-ML SaaS Products</h3>
+          <p>Backend services and web scraping pipelines for GenAI products.</p>
+          <ul class="chips"><li class="chip">Flask</li><li class="chip">FastAPI</li><li class="chip">SQLAlchemy</li><li class="chip">GCP</li><li class="chip">GenAI / RAG</li></ul>
+        </div>
+      </article>
+
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g></svg></div>
+        <div class="proj-body">
+          <h3>MailMind</h3>
+          <p>A privacy-first desktop email client. AI models running on your own machine read, summarize, organize and write your mail. Messages stay in a local SQLite cache and passwords live in the OS keychain.</p>
+          <ul class="chips"><li class="chip">Tauri</li><li class="chip">Rust</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">SQLite</li><li class="chip">Local LLMs</li></ul>
+          <div class="proj-links">
+            <a class="btn btn-sm btn-ghost fx stipple" href="https://github.com/Nandraj/mailmind" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M2 11h20M7 7l3-4M13 7l3-4M10 14l5 2.5-5 2.5z"/></g></svg></div>
+        <div class="proj-body">
+          <h3>Nandi</h3>
+          <p>An unofficial companion app for Draw Things. An LLM writes a scene-by-scene movie script, then images, clips, full movies and LoRA character datasets are generated over Draw Things' gRPC API.</p>
+          <ul class="chips"><li class="chip">Python</li><li class="chip">FastAPI</li><li class="chip">gRPC</li><li class="chip">React</li><li class="chip">Tailwind</li><li class="chip">LLM</li></ul>
+          <div class="proj-links">
+            <a class="btn btn-sm btn-ghost fx stipple" href="https://github.com/Nandraj/nandi" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></g></svg></div>
+        <div class="proj-body">
+          <h3>Cooper</h3>
+          <p>A local web app that finds duplicate, look-alike, blurry and junk photos and videos using on-device CLIP models. It moves only the files you confirm to the Trash.</p>
+          <ul class="chips"><li class="chip">FastAPI</li><li class="chip">PyTorch</li><li class="chip">OpenCLIP</li><li class="chip">OpenCV</li><li class="chip">React</li><li class="chip">TypeScript</li></ul>
+          <div class="proj-links">
+            <a class="btn btn-sm btn-ghost fx stipple" href="https://github.com/Nandraj/cooper" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></g></svg></div>
+        <div class="proj-body">
+          <h3>Shrinkly</h3>
+          <p>A desktop app that makes images and videos smaller with no visible loss, like TinyPNG but local, offline and for video too. Every lossy step is checked with SSIM or VMAF.</p>
+          <ul class="chips"><li class="chip">Tauri</li><li class="chip">Rust</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">ffmpeg</li><li class="chip">mozjpeg</li></ul>
+          <div class="proj-links">
+            <a class="btn btn-sm btn-ghost fx stipple" href="https://github.com/Nandraj/shrinkly" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></g></svg></div>
+        <div class="proj-body">
+          <h3>Longbolt</h3>
+          <p>A from-scratch LLM inference engine for Apple silicon, written in Rust with hand-written Metal kernels. It runs a 26B mixture-of-experts model with very long context on a 16 GB Mac, behind an OpenAI-compatible API.</p>
+          <ul class="chips"><li class="chip">Rust</li><li class="chip">Metal</li><li class="chip">GGUF</li><li class="chip">LLM inference</li><li class="chip">OpenAI API</li></ul>
+          <div class="proj-links">
+            <a class="btn btn-sm btn-ghost fx stipple" href="https://github.com/Nandraj/longbolt" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card proj fx stipple reveal">
+        <div class="proj-band"><svg class="big" viewBox="0 0 24 24" aria-hidden="true"><g class="line" style="stroke-width:1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M9 10l2 2 4-4"/></g></svg></div>
+        <div class="proj-body">
+          <h3>Glasshouse</h3>
+          <p>An RDP server for Windows 10/11 that shares your desktop on a private LAN, with TLS, Argon2id-hashed passwords, a LAN-only network policy and an always-visible tray icon.</p>
+          <ul class="chips"><li class="chip">Rust</li><li class="chip">IronRDP</li><li class="chip">TLS</li><li class="chip">Windows</li></ul>
+          <div class="proj-links">
+            <a class="btn btn-sm btn-ghost fx stipple" href="https://github.com/Nandraj/glasshouse" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>GitHub</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CERTIFICATIONS & EDUCATION ===================== -->
+<section id="certifications" class="section">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker"><span class="num"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4 C36 4 42 13 40 24 C38 36 28 42 18 40 C8 38 3 29 5 19 C7 10 15 5 27 7" fill="none" stroke="#F2C94C" stroke-width="4" stroke-linecap="round" filter="url(#crayon)"/></svg>05</span>always learning</span>
+      <h2>Certifications &amp; <span class="hl hl-teal hl-under">education<svg viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18 C60 6 110 26 160 14 S250 8 296 16" fill="none" stroke="#3AAFC4" stroke-width="9" stroke-linecap="round" filter="url(#crayon)"/></svg></span></h2>
+      <p>Courses I've completed on top of my professional studies.</p>
+    </header>
+
+    <div class="cert-grid">
+      <div class="card cert fx stipple reveal">
+        <svg class="medal" viewBox="0 0 64 64" aria-hidden="true"><g filter="url(#crayon)"><path d="M22 36 16 60l10-5 6 8 4-22M42 36l6 24-10-5-6 8" fill="#F4AE9E" stroke="#2B2A28" stroke-width="2.4" stroke-linejoin="round"/><circle cx="32" cy="24" r="18" fill="#3AAFC4" stroke="#2B2A28" stroke-width="2.6"/></g><path d="M32 14 l3 6 7 1 -5 5 1 7 -6-3 -6 3 1-7 -5-5 7-1z" fill="#FFFDF6" stroke="#2B2A28" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <h3>Kaggle</h3>
+        <ul class="chips"><li class="chip">Python</li><li class="chip">Data Visualization</li><li class="chip">SQL</li></ul>
+      </div>
+      <div class="card cert fx stipple reveal">
+        <svg class="medal" viewBox="0 0 64 64" aria-hidden="true"><g filter="url(#crayon)"><path d="M22 36 16 60l10-5 6 8 4-22M42 36l6 24-10-5-6 8" fill="#3AAFC4" stroke="#2B2A28" stroke-width="2.4" stroke-linejoin="round"/><circle cx="32" cy="24" r="18" fill="#F2C94C" stroke="#2B2A28" stroke-width="2.6"/></g><path d="M32 14 l3 6 7 1 -5 5 1 7 -6-3 -6 3 1-7 -5-5 7-1z" fill="#FFFDF6" stroke="#2B2A28" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <h3>freeCodeCamp</h3>
+        <ul class="chips"><li class="chip">Responsive Web Design</li></ul>
+      </div>
+      <div class="card cert fx stipple reveal">
+        <svg class="medal" viewBox="0 0 64 64" aria-hidden="true"><g filter="url(#crayon)"><path d="M22 36 16 60l10-5 6 8 4-22M42 36l6 24-10-5-6 8" fill="#F2C94C" stroke="#2B2A28" stroke-width="2.4" stroke-linejoin="round"/><circle cx="32" cy="24" r="18" fill="#F4AE9E" stroke="#2B2A28" stroke-width="2.6"/></g><path d="M32 14 l3 6 7 1 -5 5 1 7 -6-3 -6 3 1-7 -5-5 7-1z" fill="#FFFDF6" stroke="#2B2A28" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <h3>DataCamp</h3>
+        <ul class="chips"><li class="chip">Python</li><li class="chip">SQL</li><li class="chip">Git</li><li class="chip">Shell</li></ul>
+      </div>
+      <div class="card cert fx stipple reveal">
+        <svg class="medal" viewBox="0 0 64 64" aria-hidden="true"><g filter="url(#crayon)"><path d="M22 36 16 60l10-5 6 8 4-22M42 36l6 24-10-5-6 8" fill="#9CC7A4" stroke="#2B2A28" stroke-width="2.4" stroke-linejoin="round"/><circle cx="32" cy="24" r="18" fill="#3AAFC4" stroke="#2B2A28" stroke-width="2.6"/></g><path d="M32 14 l3 6 7 1 -5 5 1 7 -6-3 -6 3 1-7 -5-5 7-1z" fill="#FFFDF6" stroke="#2B2A28" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <h3>SoloLearn</h3>
+        <ul class="chips"><li class="chip">Python</li><li class="chip">HTML</li><li class="chip">JavaScript</li></ul>
+      </div>
+      <div class="card cert fx stipple reveal">
+        <svg class="medal" viewBox="0 0 64 64" aria-hidden="true"><g filter="url(#crayon)"><path d="M22 36 16 60l10-5 6 8 4-22M42 36l6 24-10-5-6 8" fill="#F4AE9E" stroke="#2B2A28" stroke-width="2.4" stroke-linejoin="round"/><circle cx="32" cy="24" r="18" fill="#9CC7A4" stroke="#2B2A28" stroke-width="2.6"/></g><path d="M32 14 l3 6 7 1 -5 5 1 7 -6-3 -6 3 1-7 -5-5 7-1z" fill="#FFFDF6" stroke="#2B2A28" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <h3>Udemy</h3>
+        <ul class="chips"><li class="chip">Python</li><li class="chip">Python OOP</li><li class="chip">Flask</li></ul>
+      </div>
+    </div>
+
+    <div class="edu-grid">
+      <div class="card edu fx stipple reveal">
+        <span class="cap fx grain"><svg width="38" height="38" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5M22 10v6"/></svg></span>
+        <div>
+          <span class="yrs">2011 – 2016</span>
+          <h3>CA (I)</h3>
+          <p>The Institute of Chartered Accountants of India</p>
+        </div>
+      </div>
+      <div class="card edu fx stipple reveal">
+        <span class="cap fx grain"><svg width="38" height="38" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5M22 10v6"/></svg></span>
+        <div>
+          <span class="yrs">2013 – 2014</span>
+          <h3>CS (E)</h3>
+          <p>The Institute of Company Secretaries of India</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="section">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker"><span class="num"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M24 4 C36 4 42 13 40 24 C38 36 28 42 18 40 C8 38 3 29 5 19 C7 10 15 5 27 7" fill="none" stroke="#3AAFC4" stroke-width="4" stroke-linecap="round" filter="url(#crayon)"/></svg>06</span>say hello</span>
+      <h2>Let's build <span class="hl hl-scribble">something<svg viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true"><path d="M10 30 L290 22 L14 46 L292 40 L18 62 L284 58" fill="none" stroke="#F2C94C" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" filter="url(#crayon)"/></svg></span></h2>
+      <p>A project, a role or just a question: my inbox is open.</p>
+    </header>
+
+    <div class="contact-grid">
+      <div class="card postcard fx grain stipple reveal" style="--fill:var(--paper-2)">
+        <span class="pstamp fx grain" aria-hidden="true">
+          <svg width="44" height="44" viewBox="0 0 24 24" class="line" style="stroke-width:1.8"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        </span>
+        <h3>Drop me a line</h3>
+        <p>I usually reply within a day or two.</p>
+        <ul class="c-list">
+          <li><a href="mailto:rathodnandraj@gmail.com"><span class="ci"><svg width="22" height="22" viewBox="0 0 24 24" class="line" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>email</small>rathodnandraj@gmail.com</span></a></li>
+          <li><a href="tel:+918511906562"><span class="ci"><svg width="22" height="22" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><small>phone</small>+91 85119 06562</span></a></li>
+          <li><a href="https://in.linkedin.com/in/nandraj-rathod" target="_blank" rel="noopener"><span class="ci"><svg width="22" height="22" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span><span><small>linkedin</small>in/nandraj-rathod</span></a></li>
+          <li><a href="https://github.com/Nandraj" target="_blank" rel="noopener"><span class="ci"><svg width="22" height="22" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></span><span><small>github</small>github.com/Nandraj</span></a></li>
+          <li><span class="row"><span class="ci"><svg width="22" height="22" viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span><small>address</small>Rajkot-360002, Gujarat, India</span></span></li>
+        </ul>
+      </div>
+
+      <form class="card form fx stipple reveal" id="contactForm" style="--fill:var(--paper-2)">
+        <h3>Or write it here</h3>
+        <div class="field">
+          <label for="f-name">your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-email">your email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="f-msg">what's on your mind?</label>
+          <textarea id="f-msg" name="message" required></textarea>
+        </div>
+        <button class="btn btn-primary fx grain stipple" type="submit">
+          <svg width="20" height="20" viewBox="0 0 24 24" class="line" style="stroke-width:2.3" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          <span>Send it</span>
+        </button>
+        <p class="form-note">This opens your email app with the message ready to send.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>© <span id="year">2026</span> Nandraj Rathod · <span class="hand">built with love for development &amp; automation</span></p>
+    <a class="to-top" href="#top"><span>back to top</span><span class="ci"><svg width="20" height="20" viewBox="0 0 24 24" class="line" style="stroke-width:2.4" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></span></a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>
+
+</body></html>
