@@ -99,6 +99,9 @@ section{scroll-margin-top:90px}
   --fill:var(--paper-2);border:2px solid var(--ink);border-radius:var(--wobble-b);
 }
 .nav-toggle svg{display:block;margin:auto}
+.nav-toggle .ico-x{display:none}
+.nav-toggle[aria-expanded="true"] .ico-bars{display:none}
+.nav-toggle[aria-expanded="true"] .ico-x{display:inline}
 
 /* ---------- buttons, chips, tags ---------- */
 .btn{
