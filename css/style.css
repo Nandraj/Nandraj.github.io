@@ -3,6 +3,7 @@
    ========================================================= */
 
 :root{
+  color-scheme:only light;
   --paper:#FAF6EC;
   --paper-2:#FFFDF6;
   --ink:#2B2A28;
